@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#ff6b6b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Wochenpost">
+  <title>Wochenpost – Ausgabe #0 (Test)</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🗞️</text></svg>">
+  <style>
+    :root {
+      --bg: #fffaf2;
+      --card: #ffffff;
+      --accent: #ff6b6b;
+      --accent-2: #4ecdc4;
+      --text: #22223b;
+      --muted: #5c5c75;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 1rem;
+    }
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, var(--accent), #ff9f68);
+      color: #fff;
+      padding: 1.5rem 1.25rem;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(255, 107, 107, 0.25);
+      margin-bottom: 1.25rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.85rem;
+      letter-spacing: 0.01em;
+    }
+    header p {
+      margin: 0.4rem 0 0;
+      opacity: 0.95;
+      font-size: 0.95rem;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 14px rgba(34, 34, 59, 0.07);
+      border: 1px solid rgba(34, 34, 59, 0.06);
+    }
+    .badge {
+      display: inline-block;
+      background: #e6f9f7;
+      color: #167a73;
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    h2 {
+      margin: 0.2rem 0 0.6rem;
+      font-size: 1.25rem;
+    }
+    details {
+      background: #f7f7fb;
+      border-radius: 12px;
+      padding: 0.75rem 1rem;
+      margin-top: 0.75rem;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>🗞️ Die Wochenpost</h1>
+      <p>Probe-Ausgabe #0 · Alles bereit für den Start!</p>
+    </header>
+
+    <section class="card">
+      <span class="badge">Willkommen</span>
+      <h2>Es funktioniert! 🎉</h2>
+      <p>
+        Deine wöchentliche Kinderzeitung ist online. Jede Woche erscheint hier automatisch
+        eine neue Ausgabe mit Wissen, Witzen, Rätseln und spannenden Themen.
+      </p>
+    </section>
+
+    <section class="card">
+      <span class="badge">Test-Rätsel</span>
+      <h2>Kannst du das lösen?</h2>
+      <p>Was hat Städte, aber keine Häuser; Berge, aber keine Bäume; und Wasser, aber keine Fische?</p>
+      <details>
+        <summary>Lösung anzeigen</summary>
+        <p style="margin: 0.6rem 0 0;"><strong>Eine Landkarte!</strong> 🗺️</p>
+      </details>
+    </section>
+
+    <footer>
+      Wochenpost · Probe-Ausgabe #0
+    </footer>
+  </div>
+</body>
+</html>

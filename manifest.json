@@ -1,0 +1,8 @@
+{
+  "name": "Die Wochenpost",
+  "short_name": "Wochenpost",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffaf2",
+  "theme_color": "#ff6b6b"
+}
