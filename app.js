@@ -368,6 +368,11 @@
 
   // Spot the 5 Differences SVG renderer
   function buildSpotDiffSvg(diffData, variant) {
+    // Allow future weekly issues to supply custom SVG scenes directly in JSON
+    const customSvg = variant === "A" ? diffData.svgA : diffData.svgB;
+    if (customSvg && typeof customSvg === "string") {
+      return customSvg;
+    }
     // variant: "A" (original) or "B" (changed)
     const scene = diffData.scene || "paddock_01";
     if (scene === "paddock_01") {
