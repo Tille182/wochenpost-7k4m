@@ -1,0 +1,8 @@
+{
+  "name": "wochenpost-7k4m",
+  "compatibility_date": "2025-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "."
+  }
+}
