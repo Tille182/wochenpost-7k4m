@@ -1,8 +1,20 @@
 {
-  "name": "Die Wochenpost",
-  "short_name": "Wochenpost",
+  "name": "Hufschlag & Handstand",
+  "short_name": "Huf & Hand",
+  "description": "Deine wöchentliche Zeitung rund um Pferde, Turnen, Rekorde, Rätsel und gute Nachrichten.",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#fffaf2",
-  "theme_color": "#ff6b6b"
+  "orientation": "portrait",
+  "background_color": "#FAF6FF",
+  "theme_color": "#B89CF5",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }

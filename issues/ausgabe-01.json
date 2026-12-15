@@ -1,0 +1,111 @@
+{
+  "id": "ausgabe-01",
+  "number": 1,
+  "dateLabel": "15. Dezember 2026",
+  "tagline": "Deine allererste Ausgabe – mit Meeres-Rettern, Wolken-Pferden, dem winzigsten Pony der Welt & 2 Rätseln!",
+  "articles": [
+    {
+      "id": "art-goodnews-1",
+      "anchor": "rubrik-goodnews",
+      "theme": "mint",
+      "kicker": "🌈 Gute Nachrichten der Woche",
+      "title": "Riesenerfolg für die Meere: Die Grüne Meeresschildkröte ist gerettet!",
+      "lead": "Manchmal zeigen Nachrichten, wie viel Menschen erreichen können, wenn sie zusammenhalten: 2026 war ein richtig gutes Jahr für die Ozeane und ihre Tiere.",
+      "paragraphs": [
+        "Gleich zwei starke Nachrichten kommen aus der Natur: Erstens trat 2026 der internationale UN-Ozeanvertrag in Kraft. Darin haben sich Länder aus aller Welt darauf geeinigt, riesige Gebiete auf dem offenen Meer besser zu schützen – Ziel ist es, bis 2030 mindestens 30 Prozent der Ozeane unter Schutz zu stellen.",
+        "Zweitens gibt es Grund zum Jubeln bei der Grünen Meeresschildkröte. Weil weltweit jahrelang Niststrände bewacht, Eier geschützt und Fischernetze sicherer gemacht wurden, schwimmen heute wieder so viele Schildkröten in den Meeren, dass sie auf der Roten Liste der Weltnaturschutzunion (IUCN) nicht mehr als gefährdet gelten!"
+      ],
+      "bullets": [
+        "Auch bei uns in Deutschland gibt es tierisch gute News: Im Thüringer Wald haben Forscher wieder niedlichen Luchs-Nachwuchs entdeckt.",
+        "Im deutschen Wattenmeer fühlen sich Kegelrobben dank ruhiger Schutzzonen so wohl, dass ihre Bestände stabil wachsen."
+      ],
+      "funFactTitle": "Schon gewusst?",
+      "funFact": "Grüne Meeresschildkröten sind gar nicht außen grün – ihren Namen haben sie von ihrer Lieblingsnahrung: Seegras und Algen!",
+      "source": "WWF / IUCN / Deutschlandfunk"
+    },
+    {
+      "id": "art-pferde-1",
+      "anchor": "rubrik-pferde-turnen",
+      "theme": "lilac",
+      "kicker": "🐴 Pferde-Ecke · Rasse der Woche",
+      "title": "Das Islandpferd: Warum es fast so weich läuft wie auf Wolken",
+      "lead": "Die meisten Pferde beherrschen drei Gangarten: Schritt, Trab und Galopp. Das Islandpferd legt einfach noch zwei Geheim-Gänge obendrauf!",
+      "paragraphs": [
+        "Islandpferde sehen oft aus wie kuschelige, zottelige Ponys – sind aber richtig kräftige, mutige Reitpferde. Ihre berühmteste Spezialität heißt Tölt: Dabei bewegen sie ihre Beine in einem besonders schnellen, gleichmäßigen Viertakt, sodass immer mindestens ein Huf den Boden berührt.",
+        "Für die Reiterin oder den Reiter fühlt sich der Tölt genial an: Es gibt fast kein Hoch-und-Runter-Wackeln im Sattel, selbst wenn das Pferd richtig flott unterwegs ist! Manche Islandpferde können sogar noch eine fünfte Gangart – den superschnellen Rennpass."
+      ],
+      "funFactTitle": "Reiter-Challenge",
+      "funFact": "Auf Islandpferde-Turnieren gibt es manchmal einen Spaß-Wettbewerb, bei dem Reiter im Tölt ein randvolles Wasserglas in der Hand halten – ohne etwas zu verschütten!",
+      "source": "Pferdewissen"
+    },
+    {
+      "id": "art-turnen-1",
+      "anchor": "rubrik-turnen",
+      "theme": "lilac",
+      "kicker": "🤸‍♀️ Turn-Ecke · Übung der Woche",
+      "title": "3 Geheim-Tricks für einen richtig sicheren Handstand",
+      "lead": "Du willst länger im Handstand stehen, ohne sofort wieder runterzukippen? Diese drei Profi-Tricks helfen dir sofort!",
+      "paragraphs": [
+        "Ein guter Handstand hat weniger mit puren Armmuskeln zu tun, als viele denken – entscheidend sind Spannung und deine Finger! Wichtig: Übe immer auf einer weichen Matte oder auf Rasen und achte darauf, dass rundherum genug Platz ist."
+      ],
+      "bullets": [
+        "Trick 1 – Finger wie kleine Saugnäpfe: Spreize die Finger weit auseinander und krall die Fingerspitzen leicht in die Matte. Kippst du nach vorne, drückst du fest mit den Fingerspitzen dagegen!",
+        "Trick 2 – Bauch fest wie ein Brett: Ziehe den Bauchnabel leicht nach innen und spanne den Po an. So verhinderst du ein Hohlkreuz und bleibst gerade wie ein Bleistift.",
+        "Trick 3 – Bauch zur Wand: Klettere mit den Füßen rückwärts eine freie Wand hoch, bis dein Bauch fast die Wand berührt. Halte 10 bis 20 Sekunden – das trainiert die perfekte gerade Linie!"
+      ],
+      "funFactTitle": "Mini-Challenge",
+      "funFact": "Schaffst du es beim nächsten Üben, die Wand-Übung 15 Sekunden lang ganz ruhig zu halten? Vergiss das Lächeln dabei nicht!",
+      "source": "Turn-Grundlagen"
+    },
+    {
+      "id": "art-rekord-1",
+      "anchor": "rubrik-rekord",
+      "theme": "rose",
+      "kicker": "🏆 Verrückter Rekord der Woche",
+      "title": "Pumuckel: Das kleinste Pferd der Welt wohnt in Deutschland!",
+      "lead": "Kaum größer als ein kleiner Hocker – und trotzdem ein waschechter Weltrekordhalter mit riesigem Herzen.",
+      "paragraphs": [
+        "Im Sauerland in Nordrhein-Westfalen lebt ein ganz besonderes Mini-Shetlandpony namens Pumuckel. An der Schulter – Reiter sagen Widerrist – misst er winzige 52,6 Zentimeter! Zum Vergleich: Ein normales Shetlandpony ist etwa doppelt so groß.",
+        "Im August 2025 hat Guinness World Records Pumuckel offiziell als das kleinste lebende männliche Pferd der Welt ausgezeichnet. Und Pumuckel hat sogar einen richtig wichtigen Job: Er arbeitet als Therapiepferd und besucht regelmäßig Kindergärten, Schulen und Seniorenheime, um Menschen zum Lächeln zu bringen."
+      ],
+      "funFactTitle": "Verrücktes Detail",
+      "funFact": "Weil Pumuckel so winzig ist, reist er manchmal gar nicht im großen Pferdeanhänger, sondern fährt gut gesichert vorne auf dem Beifahrersitz im Auto mit!",
+      "source": "Guinness World Records / RID"
+    }
+  ],
+  "wordSearch": {
+    "title": "Finde die 6 Wörter aus Stall & Turnhalle!",
+    "instructions": "Tippe erst auf den ersten Buchstaben und dann auf den letzten Buchstaben eines Wortes. Alle Wörter liegen waagerecht oder senkrecht!",
+    "grid": [
+      "HANDSTAND",
+      "MPREAWIUB",
+      "KOFZTMBRS",
+      "LNUBTREMP",
+      "WYIMEFKUA",
+      "RBMULZDIG",
+      "GALOPPRMA",
+      "EIZMUBWFT",
+      "BRKOPPELM"
+    ],
+    "words": [
+      { "word": "HANDSTAND", "start": [0, 0], "end": [0, 8] },
+      { "word": "SATTEL", "start": [0, 4], "end": [5, 4] },
+      { "word": "PONY", "start": [1, 1], "end": [4, 1] },
+      { "word": "SPAGAT", "start": [2, 8], "end": [7, 8] },
+      { "word": "GALOPP", "start": [6, 0], "end": [6, 5] },
+      { "word": "KOPPEL", "start": [8, 2], "end": [8, 7] }
+    ]
+  },
+  "spotDifference": {
+    "title": "Auf der Pferdekoppel: Finde die 5 Unterschiede!",
+    "instructions": "Vergleiche Bild A und Bild B ganz genau. Tippe direkt auf jeden Unterschied, den du entdeckst – egal ob im oberen oder im unteren Bild!",
+    "scene": "paddock_01",
+    "differences": [
+      { "id": "saddle", "label": "Die Satteldecke des Ponys (Farbe & Stern)", "x": 209, "y": 157, "r": 26 },
+      { "id": "apple", "label": "Der dritte Apfel im Baum links", "x": 66, "y": 112, "r": 22 },
+      { "id": "horseshoe", "label": "Das goldene Hufeisen am Stallgiebel", "x": 343, "y": 99, "r": 22 },
+      { "id": "butterfly", "label": "Der rosa Schmetterling über dem Zaun", "x": 158, "y": 76, "r": 22 },
+      { "id": "bucket", "label": "Die Farbe des Wasser-Eimers (blau vs. gelb)", "x": 328, "y": 224, "r": 24 }
+    ]
+  }
+}

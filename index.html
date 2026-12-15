@@ -2,127 +2,74 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#ff6b6b">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#B89CF5">
+  <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="Wochenpost">
-  <title>Wochenpost – Ausgabe #0 (Test)</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🗞️</text></svg>">
-  <style>
-    :root {
-      --bg: #fffaf2;
-      --card: #ffffff;
-      --accent: #ff6b6b;
-      --accent-2: #4ecdc4;
-      --text: #22223b;
-      --muted: #5c5c75;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      padding: 1rem;
-    }
-    .wrap {
-      max-width: 640px;
-      margin: 0 auto;
-    }
-    header {
-      background: linear-gradient(135deg, var(--accent), #ff9f68);
-      color: #fff;
-      padding: 1.5rem 1.25rem;
-      border-radius: 20px;
-      text-align: center;
-      box-shadow: 0 8px 20px rgba(255, 107, 107, 0.25);
-      margin-bottom: 1.25rem;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 1.85rem;
-      letter-spacing: 0.01em;
-    }
-    header p {
-      margin: 0.4rem 0 0;
-      opacity: 0.95;
-      font-size: 0.95rem;
-    }
-    .card {
-      background: var(--card);
-      border-radius: 18px;
-      padding: 1.25rem;
-      margin-bottom: 1rem;
-      box-shadow: 0 4px 14px rgba(34, 34, 59, 0.07);
-      border: 1px solid rgba(34, 34, 59, 0.06);
-    }
-    .badge {
-      display: inline-block;
-      background: #e6f9f7;
-      color: #167a73;
-      font-weight: 700;
-      font-size: 0.78rem;
-      padding: 0.25rem 0.65rem;
-      border-radius: 999px;
-      margin-bottom: 0.5rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-    h2 {
-      margin: 0.2rem 0 0.6rem;
-      font-size: 1.25rem;
-    }
-    details {
-      background: #f7f7fb;
-      border-radius: 12px;
-      padding: 0.75rem 1rem;
-      margin-top: 0.75rem;
-    }
-    summary {
-      cursor: pointer;
-      font-weight: 700;
-      color: var(--accent);
-    }
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      margin-top: 1.5rem;
-    }
-  </style>
+  <meta name="apple-mobile-web-app-title" content="Hufschlag &amp; Handstand">
+  <title>Hufschlag &amp; Handstand – Deine Wochenzeitung</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <h1>🗞️ Die Wochenpost</h1>
-      <p>Probe-Ausgabe #0 · Alles bereit für den Start!</p>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <div class="page-shell">
+    <header class="masthead">
+      <div class="masthead-sparkles" aria-hidden="true">✦ ✧ ★ ✧ ✦</div>
+      <div class="masthead-badge" id="issue-badge">Lade Ausgabe …</div>
+      <h1 class="masthead-title">Hufschlag &amp; Handstand</h1>
+      <p class="masthead-subtitle" id="issue-tagline">Pferde, Turnen, Rekorde, Rätsel &amp; garantiert gute Nachrichten</p>
+
+      <div class="stats-bar" aria-label="Dein Fortschritt">
+        <div class="stat-pill stat-stars" title="Deine gesammelten Sterne über alle Ausgaben">
+          <span class="stat-icon" aria-hidden="true">⭐</span>
+          <span><strong id="total-stars">0</strong> Sterne</span>
+        </div>
+        <div class="stat-pill stat-read">
+          <span class="stat-icon" aria-hidden="true">📖</span>
+          <span><strong id="read-count">0/0</strong> gelesen</span>
+        </div>
+        <div class="stat-pill stat-puzzles">
+          <span class="stat-icon" aria-hidden="true">🧩</span>
+          <span><strong id="puzzle-count">0/2</strong> Rätsel</span>
+        </div>
+      </div>
+
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
     </header>
 
-    <section class="card">
-      <span class="badge">Willkommen</span>
-      <h2>Es funktioniert! 🎉</h2>
-      <p>
-        Deine wöchentliche Kinderzeitung ist online. Jede Woche erscheint hier automatisch
-        eine neue Ausgabe mit Wissen, Witzen, Rätseln und spannenden Themen.
-      </p>
-    </section>
+    <nav class="quick-nav" aria-label="Rubriken">
+      <a href="#rubrik-goodnews" class="nav-chip chip-mint">🌈 Gute News</a>
+      <a href="#rubrik-pferde-turnen" class="nav-chip chip-lilac">🐴 Pferde &amp; Turnen</a>
+      <a href="#rubrik-rekord" class="nav-chip chip-rose">🏆 Rekord</a>
+      <a href="#rubrik-wortsuche" class="nav-chip chip-lilac">🔤 Wortsuche</a>
+      <a href="#rubrik-fehler" class="nav-chip chip-mint">🔍 5 Fehler</a>
+    </nav>
 
-    <section class="card">
-      <span class="badge">Test-Rätsel</span>
-      <h2>Kannst du das lösen?</h2>
-      <p>Was hat Städte, aber keine Häuser; Berge, aber keine Bäume; und Wasser, aber keine Fische?</p>
-      <details>
-        <summary>Lösung anzeigen</summary>
-        <p style="margin: 0.6rem 0 0;"><strong>Eine Landkarte!</strong> 🗺️</p>
-      </details>
-    </section>
+    <main id="issue-content" class="content-flow">
+      <div class="loading-card">
+        <p>Deine Zeitung wird aufgeschlagen … ✨</p>
+      </div>
+    </main>
 
-    <footer>
-      Wochenpost · Probe-Ausgabe #0
+    <footer class="site-footer">
+      <div id="archive-bar" class="archive-bar" hidden>
+        <label for="issue-select">📚 Ausgabe wechseln:</label>
+        <select id="issue-select" class="issue-select"></select>
+      </div>
+      <p class="footer-note">Hufschlag &amp; Handstand · Jede Woche neu · Ohne Werbung &amp; ohne Grusel-News</p>
+      <button type="button" id="reset-issue-btn" class="reset-link">Rätsel dieser Ausgabe nochmal spielen</button>
     </footer>
   </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
 </body>
 </html>
