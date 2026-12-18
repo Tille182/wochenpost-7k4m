@@ -895,7 +895,15 @@
     sel.innerHTML = allIssuesIndex
       .map((item) => `<option value="${escapeHtml(item.file)}" ${item.id === selectedId ? "selected" : ""}>Ausgabe #${item.number} (${escapeHtml(item.dateLabel)})</option>`)
       .join("");
-    sel.onchange = () => loadIssueFromFile(sel.value);
+    sel.onchange = async () => {
+      try {
+        await loadIssueFromFile(`./issues/${sel.value}`);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        showToast(`📚 Ausgabe #${currentIssue.number} geladen!`);
+      } catch (err) {
+        showToast("Konnte Ausgabe gerade nicht laden – bitte nochmal versuchen.");
+      }
+    };
   }
 
   async function loadIssueFromFile(filePath) {
