@@ -1,0 +1,43 @@
+name: Android APK bauen
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - 'android-app/**'
+      - '.github/workflows/build-apk.yml'
+
+jobs:
+  build-apk:
+    name: Hufschlag & Handstand APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Java 17 einrichten
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Gradle 8.9 einrichten
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: APK kompilieren
+        working-directory: android-app
+        run: gradle assembleDebug --no-daemon
+
+      - name: APK umbenennen
+        run: cp android-app/app/build/outputs/apk/debug/app-debug.apk hufschlag-und-handstand.apk
+
+      - name: APK als Download bereitstellen
+        uses: actions/upload-artifact@v4
+        with:
+          name: hufschlag-und-handstand-apk
+          path: hufschlag-und-handstand.apk
+          retention-days: 90

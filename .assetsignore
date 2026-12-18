@@ -2,4 +2,6 @@ wrangler.jsonc
 .assetsignore
 .gitignore
 .git
+.github
+android-app
 README.md
