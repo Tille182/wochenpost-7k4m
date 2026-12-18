@@ -1,6 +1,12 @@
 {
   "issues": [
     {
+      "id": "ausgabe-02",
+      "number": 2,
+      "dateLabel": "18. Dezember 2026",
+      "file": "ausgabe-02.json"
+    },
+    {
       "id": "ausgabe-01",
       "number": 1,
       "dateLabel": "15. Dezember 2026",

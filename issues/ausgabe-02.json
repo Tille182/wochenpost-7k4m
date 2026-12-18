@@ -1,0 +1,241 @@
+{
+  "id": "ausgabe-02",
+  "number": 2,
+  "dateLabel": "18. Dezember 2026",
+  "tagline": "Profi-Edition: Handstand-Upgrades nach dem Schweizer, Dressur-Geheimnisse, 11×11-Wortsuche & 7 Fehler!",
+  "articles": [
+    {
+      "id": "art-goodnews-2",
+      "anchor": "rubrik-goodnews",
+      "theme": "mint",
+      "kicker": "🌈 Gute Nachrichten der Woche",
+      "title": "Ein riesiger neuer Nationalpark für 12.000 Koalas – und die Wisente sind zurück!",
+      "lead": "Gleich zwei große Tier-Comebacks zeigen, wie stark Naturschutz wirkt, wenn man Tieren wieder echten Platz lässt.",
+      "paragraphs": [
+        "In Australien entsteht der riesige Great Koala National Park: Auf einer Fläche so groß wie hunderttausende Fußballfelder bekommen rund 12.000 Koalas und viele weitere seltene Tiere einen geschützten Wald, in dem keine Bäume mehr für sie abgeholzt werden.",
+        "Und auch direkt vor unserer Haustür in Europa gibt es Grund zum Jubeln: Vor etwa 100 Jahren waren wilde Wisente – die europäischen Bisons – fast vollständig ausgestorben. Dank jahrzehntelanger Schutzprojekte wandern heute wieder kräftige Herden durch Wälder in Deutschland, Polen und Rumänien."
+      ],
+      "funFactTitle": "Wald-Gärtner auf vier Hufen",
+      "funFact": "Wisente sind echte Landschaftspfleger: Weil sie junge Sträucher anknabbern und mit ihren Hufen den Boden auflockern, entstehen sonnige Lichtungen für Schmetterlinge, Wildblumen und seltene Käfer!",
+      "source": "Good News / Positive News"
+    },
+    {
+      "id": "art-pferde-2",
+      "anchor": "rubrik-pferde-turnen",
+      "theme": "lilac",
+      "kicker": "🐴 Pferde-Ecke · Profi-Reitwissen",
+      "title": "Wie Pferde seitwärts tanzen: Das Geheimnis hinter der Traversale",
+      "lead": "Auf großen Dressurturnieren sieht es oft aus, als würden Pferde schräg über das Viereck schweben – doch dahinter steckt echtes Muskel- und Balance-Training.",
+      "paragraphs": [
+        "In der Dressur gibt es sogenannte Seitengänge – einer der elegantesten heißt Traversale. Dabei läuft das Pferd gleichzeitig vorwärts und seitwärts, kreuzt bei jedem Schritt geschmeidig die Beine übereinander und biegt sich sogar leicht in die Richtung, in die es unterwegs ist.",
+        "Das sieht nicht nur wunderschön aus, sondern hat denselben Sinn wie Kraft- und Beweglichkeitstraining beim Gerätturnen: Die Hinterbeine treten weit unter den Schwerpunkt, der Rücken schwingt locker mit und das Pferd bleibt lange fit und gesund."
+      ],
+      "bullets": [
+        "Vorübung der Profis: Bevor ein Pferd die Traversale lernt, übt es erst das einfachere Schenkelweichen und das Schulterherein.",
+        "Feine Hilfen: Gute Reiterinnen brauchen dafür kaum sichtbare Bewegungen – schon eine winzige Gewichtsverlagerung im Sattel sagt dem Pferd, wohin der nächste Schritt geht."
+      ],
+      "funFactTitle": "Schon gewusst?",
+      "funFact": "Pferde haben ein fast 350-Grad-Rundumsichtfeld – nur direkt vor ihrer Nasenspitze und genau hinter dem Schweif haben sie einen kleinen blinden Fleck!",
+      "source": "Reitlehre & Dressurwissen"
+    },
+    {
+      "id": "art-turnen-2",
+      "anchor": "rubrik-turnen",
+      "theme": "lilac",
+      "kicker": "🤸‍♀️ Turn-Ecke · Profi-Level",
+      "title": "Nach dem Schweizer: 3 richtig coole Upgrades für deinen Handstand!",
+      "lead": "Du kannst schon den Schweizer und stehst sicher im freien Handstand? Respekt – das ist echtes Profi-Niveau! Hier kommen drei spannende nächste Challenges.",
+      "paragraphs": [
+        "Wenn Grundspannung und Kraft schon sitzen, fängt der richtig coole Teil des Handstand-Trainings an: Kontrolle, Drehungen und Kraft in Zeitlupe. Achte wie immer auf eine sichere Matte und genug freien Platz rundherum!"
+      ],
+      "bullets": [
+        "Upgrade 1 – Handstand-Pirouette (180° & 360°): Drücke dich aktiv aus den Schultern heraus, verlagere dein Gewicht kurz sauber über eine Hand und setze die andere Hand kontrolliert um. Zuerst eine halbe Drehung (180°), und wenn die ruhig steht, die volle 360°-Pirouette!",
+        "Upgrade 2 – Zeitlupen-Schweizer rückwärts: Starte im ruhigen Handstand und senke die gegrätschten Beine so langsam und lautlos wie möglich ab, ohne abzusetzen – halte die Füße kurz vor dem Boden schwebend und drücke dich, wenn noch Power da ist, direkt wieder hoch!",
+        "Upgrade 3 – Ruhige Schulter-Taps im freien Stand: Verlagere dein Gewicht ganz weich auf den linken Arm und tippe mit der rechten Hand blitzschnell deine rechte Schulter an (danach Seitenwechsel) – das Ziel ist, dass die Hüfte dabei kaum wackelt."
+      ],
+      "funFactTitle": "Profi-Geheimnis",
+      "funFact": "Je ruhiger deine Atmung im Handstand bleibt, desto weniger zittert dein Körper – viele Top-Turnerinnen atmen bewusst ruhig durch die Nase weiter, statt die Luft anzuhalten!",
+      "source": "Gerätturn-Technik"
+    },
+    {
+      "id": "art-rekord-2",
+      "anchor": "rubrik-rekord",
+      "theme": "rose",
+      "kicker": "🏆 Doppel-Rekord der Woche",
+      "title": "2,47 Meter hoch gesprungen – und 50 Meter im Handstand gesprintet!",
+      "lead": "Diese Woche feiern wir gleich zwei unglaubliche Weltrekorde – einen aus der Pferdewelt und einen für echte Handstand-Asse.",
+      "paragraphs": [
+        "Am 5. Februar 1949 schrieb das Vollblutpferd Huaso in Chile Sportgeschichte: Mit seinem Reiter Alberto Larraguibel übersprang es ein gigantisches Hindernis von 2,47 Metern Höhe! Das ist höher als eine normale Zimmertür – und der Rekord steht seit über 77 Jahren ungeschlagen in den Geschichtsbüchern.",
+        "Und wie schnell kann ein Mensch auf den Händen rennen? Den offiziellen Guinness-Weltrekord über 50 Meter Handstand-Laufen hält Mark Kenny seit 1994 in unglaublichen 16,93 Sekunden – das sind rund drei Meter pro Sekunde, kopfüber!"
+      ],
+      "funFactTitle": "Zum Staunen",
+      "funFact": "Bei einem 2,47-Meter-Sprung hebt das Pferd nicht einfach senkrecht ab – es braucht erst einen kraftvollen, völlig ruhigen Galopp-Anlauf und drückt sich mit gewaltiger Kraft aus der Hinterhand ab.",
+      "source": "Guinness World Records"
+    }
+  ],
+  "wordSearch": {
+    "title": "Profi-Wortsuche (11×11): Finde alle 8 Begriffe!",
+    "instructions": "Diesmal wird’s kniffliger: Die 8 Profi-Wörter aus Stall & Turnhalle sind waagerecht, senkrecht, DIAGONAL und teilweise sogar RÜCKWÄRTS versteckt! Tippe erst den Anfang und dann das Ende eines Wortes an.",
+    "grid": [
+      "SETTEUORIPF",
+      "GCNAUIIBKTL",
+      "NPHZPEIRNRI",
+      "AROWGTUAEAC",
+      "GKKFESKNIVK",
+      "NPULSIGESEF",
+      "EVEEBNZVURL",
+      "GNRMLVGENSA",
+      "ODBMESDURAC",
+      "BAOSAUHEPLK",
+      "STEIGBUEGEL"
+    ],
+    "words": [
+      {
+        "word": "SCHWEIZER",
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          8,
+          8
+        ]
+      },
+      {
+        "word": "PIROUETTE",
+        "start": [
+          0,
+          9
+        ],
+        "end": [
+          0,
+          1
+        ]
+      },
+      {
+        "word": "FLICKFLACK",
+        "start": [
+          0,
+          10
+        ],
+        "end": [
+          9,
+          10
+        ]
+      },
+      {
+        "word": "STEIGBUEGEL",
+        "start": [
+          10,
+          0
+        ],
+        "end": [
+          10,
+          10
+        ]
+      },
+      {
+        "word": "BOGENGANG",
+        "start": [
+          9,
+          0
+        ],
+        "end": [
+          1,
+          0
+        ]
+      },
+      {
+        "word": "DRESSUR",
+        "start": [
+          8,
+          1
+        ],
+        "end": [
+          2,
+          7
+        ]
+      },
+      {
+        "word": "TRAVERSALE",
+        "start": [
+          1,
+          9
+        ],
+        "end": [
+          10,
+          9
+        ]
+      },
+      {
+        "word": "HUASO",
+        "start": [
+          9,
+          6
+        ],
+        "end": [
+          9,
+          2
+        ]
+      }
+    ]
+  },
+  "spotDifference": {
+    "title": "In der Turnhalle: Finde alle 7 versteckten Unterschiede!",
+    "instructions": "Adleraugen-Challenge! Diesmal verstecken sich 7 knifflige Unterschiede in der Turnhalle zwischen Bild A und Bild B. Tippe direkt auf jeden Unterschied – im oberen oder im unteren Bild!",
+    "scene": "gym_02",
+    "svgA": "<svg class=\"diff-svg\" data-variant=\"A\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Turnhallen-Suchbild A\">\n  <defs>\n    <linearGradient id=\"wall-A\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#F6F0FF\"/>\n      <stop offset=\"100%\" stop-color=\"#FFF5FA\"/>\n    </linearGradient>\n    <linearGradient id=\"floor-A\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#FDE9D2\"/>\n      <stop offset=\"100%\" stop-color=\"#F5D3B3\"/>\n    </linearGradient>\n  </defs>\n\n  <!-- Gym Wall & Wooden Floor -->\n  <rect width=\"420\" height=\"175\" fill=\"url(#wall-A)\"/>\n  <rect y=\"175\" width=\"420\" height=\"85\" fill=\"url(#floor-A)\"/>\n  <line x1=\"0\" y1=\"175\" x2=\"420\" y2=\"175\" stroke=\"#DEC8EA\" stroke-width=\"3\"/>\n  <!-- Subtle floor planks -->\n  <line x1=\"0\" y1=\"202\" x2=\"420\" y2=\"202\" stroke=\"#EBC3A0\" stroke-width=\"1.2\"/>\n  <line x1=\"0\" y1=\"230\" x2=\"420\" y2=\"230\" stroke=\"#EBC3A0\" stroke-width=\"1.2\"/>\n\n  <!-- High Gym Window (center-right) -->\n  <g transform=\"translate(245,22)\">\n    <rect width=\"68\" height=\"44\" rx=\"6\" fill=\"#DDF5FF\" stroke=\"#C5B2E6\" stroke-width=\"2.5\"/>\n    <line x1=\"34\" y1=\"0\" x2=\"34\" y2=\"44\" stroke=\"#C5B2E6\" stroke-width=\"2\"/>\n    <ellipse cx=\"20\" cy=\"22\" rx=\"11\" ry=\"6\" fill=\"#FFFFFF\" opacity=\"0.9\"/>\n    <ellipse cx=\"52\" cy=\"17\" rx=\"9\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.85\"/>\n  </g>\n\n  <!-- DIFF 1: Wall Clock (3:00 in A vs 9:00 in B) at (205, 42) -->\n  <g transform=\"translate(205,42)\">\n    <circle r=\"20\" fill=\"#FFFFFF\" stroke=\"#B89CF5\" stroke-width=\"3\"/>\n    <circle cx=\"0\" cy=\"-14\" r=\"1.5\" fill=\"#7B56C9\"/>\n    <circle cx=\"14\" cy=\"0\" r=\"1.5\" fill=\"#7B56C9\"/>\n    <circle cx=\"0\" cy=\"14\" r=\"1.5\" fill=\"#7B56C9\"/>\n    <circle cx=\"-14\" cy=\"0\" r=\"1.5\" fill=\"#7B56C9\"/>\n    <line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-11\" stroke=\"#462B7A\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n    <line x1='0' y1='0' x2='10' y2='0' stroke='#F596BE' stroke-width='2.6' stroke-linecap='round'/>\n    <circle r=\"2.5\" fill=\"#462B7A\"/>\n  </g>\n\n  <!-- Stall Bars (Sprossenwand) Left -->\n  <g>\n    <rect x=\"20\" y=\"34\" width=\"8\" height=\"142\" rx=\"3\" fill=\"#D5A67E\" stroke=\"#B2815B\" stroke-width=\"1.5\"/>\n    <rect x=\"64\" y=\"34\" width=\"8\" height=\"142\" rx=\"3\" fill=\"#D5A67E\" stroke=\"#B2815B\" stroke-width=\"1.5\"/>\n    <rect x=\"26\" y=\"48\" width=\"40\" height=\"5\" rx=\"2\" fill=\"#E6BE98\"/>\n    <rect x=\"26\" y=\"66\" width=\"40\" height=\"5\" rx=\"2\" fill=\"#E6BE98\"/>\n    <rect x=\"26\" y=\"84\" width=\"40\" height=\"5\" rx=\"2\" fill=\"#E6BE98\"/>\n    <rect x=\"26\" y=\"102\" width=\"40\" height=\"5\" rx=\"2\" fill=\"#E6BE98\"/>\n    <!-- DIFF 2: Missing 5th rung in B at (46, 122) -->\n    <rect x='26' y='120' width='40' height='5' rx='2' fill='#E6BE98'/>\n    <rect x=\"26\" y=\"138\" width=\"40\" height=\"5\" rx=\"2\" fill=\"#E6BE98\"/>\n    <rect x=\"26\" y=\"156\" width=\"40\" height=\"5\" rx=\"2\" fill=\"#E6BE98\"/>\n  </g>\n\n  <!-- Horse Poster on Wall -->\n  <g transform=\"translate(96,52)\">\n    <rect width=\"62\" height=\"54\" rx=\"6\" fill=\"#FFFDF9\" stroke=\"#F596BE\" stroke-width=\"2.5\"/>\n    <rect x=\"5\" y=\"5\" width=\"52\" height=\"44\" rx=\"4\" fill=\"#EAFCF6\"/>\n    <!-- Mini cute horse silhouette -->\n    <ellipse cx=\"30\" cy=\"31\" rx=\"13\" ry=\"8\" fill=\"#C9946F\"/>\n    <rect x=\"21\" y=\"35\" width=\"3.5\" height=\"10\" rx=\"1.5\" fill=\"#B57D58\"/>\n    <rect x=\"35\" y=\"35\" width=\"3.5\" height=\"10\" rx=\"1.5\" fill=\"#B57D58\"/>\n    <path d=\"M 20 29 L 15 19 L 23 20 L 26 27 Z\" fill=\"#C9946F\"/>\n    <circle cx=\"17\" cy=\"21\" r=\"1.2\" fill=\"#332944\"/>\n    <!-- DIFF 3: Golden Star (A) vs Pink Heart/Circle (B) on poster corner at (144, 65) -->\n    <polygon points='47,9 49,13 53,13 50,16 51,20 47,17.5 43,20 44,16 41,13 45,13' fill='#FFD166'/>\n  </g>\n\n  <!-- Trophy Shelf (Right) -->\n  <g transform=\"translate(322,50)\">\n    <rect x=\"0\" y=\"34\" width=\"80\" height=\"7\" rx=\"3\" fill=\"#D5A67E\" stroke=\"#B2815B\" stroke-width=\"1.5\"/>\n    <!-- Left trophy -->\n    <rect x=\"10\" y=\"29\" width=\"12\" height=\"5\" rx=\"1\" fill=\"#8C6AD6\"/>\n    <path d=\"M 11 15 L 21 15 L 19 26 L 13 26 Z\" fill=\"#FFD166\" stroke=\"#C99310\" stroke-width=\"1.5\"/>\n    <rect x=\"14.5\" y=\"26\" width=\"3\" height=\"3\" fill=\"#C99310\"/>\n    <!-- DIFF 4: Middle tall trophy Gold (A) vs Mint-Silver (B) at (362, 66) -->\n    <rect x=\"33\" y=\"29\" width=\"14\" height=\"5\" rx=\"1\" fill=\"#8C6AD6\"/>\n    <path d=\"M 33 10 L 47 10 L 44 26 L 36 26 Z\" fill=\"#FFD166\" stroke=\"#C99310\" stroke-width=\"1.6\"/>\n    <rect x=\"38.5\" y=\"26\" width=\"3\" height=\"3\" fill=\"#C99310\"/>\n    <!-- Right trophy -->\n    <rect x=\"58\" y=\"29\" width=\"12\" height=\"5\" rx=\"1\" fill=\"#8C6AD6\"/>\n    <path d=\"M 59 16 L 69 16 L 67 26 L 61 26 Z\" fill=\"#FFD166\" stroke=\"#C99310\" stroke-width=\"1.5\"/>\n    <rect x=\"62.5\" y=\"26\" width=\"3\" height=\"3\" fill=\"#C99310\"/>\n  </g>\n\n  <!-- Pastel Gym Mat (under balance beam) -->\n  <g>\n    <polygon points=\"105,212 315,212 332,238 88,238\" fill=\"#D6C4FA\" stroke=\"#9B7BE8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n    <rect x=\"88\" y=\"238\" width=\"244\" height=\"9\" rx=\"3\" fill=\"#B89CF5\" stroke=\"#8C6AD6\" stroke-width=\"2\"/>\n  </g>\n\n  <!-- Balance Beam (Schwebebalken) -->\n  <g>\n    <!-- Left leg -->\n    <rect x=\"142\" y=\"156\" width=\"12\" height=\"62\" rx=\"3\" fill=\"#E8E0F5\" stroke=\"#9B7BE8\" stroke-width=\"2\"/>\n    <rect x=\"132\" y=\"214\" width=\"32\" height=\"7\" rx=\"3\" fill=\"#B89CF5\"/>\n    <!-- Right leg -->\n    <rect x=\"266\" y=\"156\" width=\"12\" height=\"62\" rx=\"3\" fill=\"#E8E0F5\" stroke=\"#9B7BE8\" stroke-width=\"2\"/>\n    <rect x=\"256\" y=\"214\" width=\"32\" height=\"7\" rx=\"3\" fill=\"#B89CF5\"/>\n    <!-- DIFF 5: Decorative bow/stripe on right beam leg (present in A, missing in B) at (272, 185) -->\n    <rect x='265' y='178' width='14' height='6' rx='2' fill='#FF8AB8'/><rect x='265' y='188' width='14' height='6' rx='2' fill='#6CD5B7'/>\n    <!-- Main Beam -->\n    <rect x=\"116\" y=\"142\" width=\"188\" height=\"16\" rx=\"5\" fill=\"#F6D5B0\" stroke=\"#C69464\" stroke-width=\"2.5\"/>\n  </g>\n\n  <!-- Cute Gymnast doing a straight Handstand on the Balance Beam! -->\n  <g transform=\"translate(210,142)\">\n    <!-- Hands & Arms -->\n    <rect x=\"-10\" y=\"-28\" width=\"6\" height=\"28\" rx=\"3\" fill=\"#FFD9C0\" stroke=\"#D9A182\" stroke-width=\"1.2\"/>\n    <rect x=\"4\" y=\"-28\" width=\"6\" height=\"28\" rx=\"3\" fill=\"#FFD9C0\" stroke=\"#D9A182\" stroke-width=\"1.2\"/>\n    <!-- Head & Ponytail -->\n    <circle cx=\"0\" cy=\"-22\" r=\"8.5\" fill=\"#FFD9C0\" stroke=\"#D9A182\" stroke-width=\"1.2\"/>\n    <path d=\"M -8 -24 Q -14 -14 -9 -6\" fill=\"none\" stroke=\"#8C5E3C\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <circle cx=\"-10\" cy=\"-23\" r=\"2.5\" fill=\"#FF8AB8\"/>\n    <!-- Leotard Torso (Pastel Rose/Lilac) -->\n    <path d=\"M -9 -28 L 9 -28 L 7 -54 L -7 -54 Z\" fill=\"#FF8AB8\" stroke=\"#D1588D\" stroke-width=\"1.5\"/>\n    <!-- Straight Legs in perfect handstand! -->\n    <rect x=\"-6\" y=\"-86\" width=\"5.5\" height=\"34\" rx=\"2.5\" fill=\"#FFD9C0\" stroke=\"#D9A182\" stroke-width=\"1.2\"/>\n    <rect x=\"0.5\" y=\"-86\" width=\"5.5\" height=\"34\" rx=\"2.5\" fill=\"#FFD9C0\" stroke=\"#D9A182\" stroke-width=\"1.2\"/>\n  </g>\n\n  <!-- Chalk Bucket (Magnesia-Eimer) Left Foreground -->\n  <g transform=\"translate(30,192)\">\n    <path d=\"M 6 12 L 42 12 L 38 48 L 10 48 Z\" fill=\"#FFFFFF\" stroke=\"#9B7BE8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n    <ellipse cx=\"24\" cy=\"12\" rx=\"18\" ry=\"5\" fill=\"#F0EBFA\" stroke=\"#9B7BE8\" stroke-width=\"2\"/>\n    <!-- Chalk mound -->\n    <ellipse cx=\"24\" cy=\"10\" rx=\"12\" ry=\"4\" fill=\"#FFFFFF\"/>\n    <!-- DIFF 6: Floating white chalk puff above bucket (A) vs none (B) at (54, 186) -->\n    <g fill='#FFFFFF' stroke='#D4C5F0' stroke-width='1.5'><circle cx='18' cy='-4' r='6'/><circle cx='27' cy='-7' r='7'/><circle cx='34' cy='-2' r='5'/></g>\n  </g>\n\n  <!-- Rhythmic Gymnastics Ribbon Stick (Right Foreground) -->\n  <g transform=\"translate(340,198)\">\n    <!-- Ribbon swirl -->\n    <path d=\"M 14 26 Q 32 8 48 20 Q 60 30 42 42 Q 26 50 56 46\" fill=\"none\" stroke=\"#FF8AB8\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n    <!-- Stick -->\n    <line x1=\"0\" y1=\"42\" x2=\"18\" y2=\"24\" stroke=\"#8C6AD6\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  </g>\n\n  <!-- Dynamic markers overlay -->\n  <g class=\"diff-overlay\"></g>\n</svg>",
+    "svgB": "<svg class=\"diff-svg\" data-variant=\"B\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Turnhallen-Suchbild B\">\n  <defs>\n    <linearGradient id=\"wall-B\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#F6F0FF\"/>\n      <stop offset=\"100%\" stop-color=\"#FFF5FA\"/>\n    </linearGradient>\n    <linearGradient id=\"floor-B\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#FDE9D2\"/>\n      <stop offset=\"100%\" stop-color=\"#F5D3B3\"/>\n    </linearGradient>\n  </defs>\n\n  <!-- Gym Wall & Wooden Floor -->\n  <rect width=\"420\" height=\"175\" fill=\"url(#wall-B)\"/>\n  <rect y=\"175\" width=\"420\" height=\"85\" fill=\"url(#floor-B)\"/>\n  <line x1=\"0\" y1=\"175\" x2=\"420\" y2=\"175\" stroke=\"#DEC8EA\" stroke-width=\"3\"/>\n  <!-- Subtle floor planks -->\n  <line x1=\"0\" y1=\"202\" x2=\"420\" y2=\"202\" stroke=\"#EBC3A0\" stroke-width=\"1.2\"/>\n  <line x1=\"0\" y1=\"230\" x2=\"420\" y2=\"230\" stroke=\"#EBC3A0\" stroke-width=\"1.2\"/>\n\n  <!-- High Gym Window (center-right) -->\n  <g transform=\"translate(245,22)\">\n    <rect width=\"68\" height=\"44\" rx=\"6\" fill=\"#DDF5FF\" stroke=\"#C5B2E6\" stroke-width=\"2.5\"/>\n    <line x1=\"34\" y1=\"0\" x2=\"34\" y2=\"44\" stroke=\"#C5B2E6\" stroke-width=\"2\"/>\n    <ellipse cx=\"20\" cy=\"22\" rx=\"11\" ry=\"6\" fill=\"#FFFFFF\" opacity=\"0.9\"/>\n    <ellipse cx=\"52\" cy=\"17\" rx=\"9\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.85\"/>\n  </g>\n\n  <!-- DIFF 1: Wall Clock (3:00 in A vs 9:00 in B) at (205, 42) -->\n  <g transform=\"translate(205,42)\">\n    <circle r=\"20\" fill=\"#FFFFFF\" stroke=\"#B89CF5\" stroke-width=\"3\"/>\n    <circle cx=\"0\" cy=\"-14\" r=\"1.5\" fill=\"#7B56C9\"/>\n    <circle cx=\"14\" cy=\"0\" r=\"1.5\" fill=\"#7B56C9\"/>\n    <circle cx=\"0\" cy=\"14\" r=\"1.5\" fill=\"#7B56C9\"/>\n    <circle cx=\"-14\" cy=\"0\" r=\"1.5\" fill=\"#7B56C9\"/>\n    <line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"-11\" stroke=\"#462B7A\" stroke-width=\"2.4\" stroke-linecap=\"round\"/>\n    <line x1='0' y1='0' x2='-10' y2='0' stroke='#F596BE' stroke-width='2.6' stroke-linecap='round'/>\n    <circle r=\"2.5\" fill=\"#462B7A\"/>\n  </g>\n\n  <!-- Stall Bars (Sprossenwand) Left -->\n  <g>\n    <rect x=\"20\" y=\"34\" width=\"8\" height=\"142\" rx=\"3\" fill=\"#D5A67E\" stroke=\"#B2815B\" stroke-width=\"1.5\"/>\n    <rect x=\"64\" y=\"34\" width=\"8\" height=\"142\" rx=\"3\" fill=\"#D5A67E\" stroke=\"#B2815B\" stroke-width=\"1.5\"/>\n    <rect x=\"26\" y=\"48\" width=\"40\" height=\"5\" rx=\"2\" fill=\"#E6BE98\"/>\n    <rect x=\"26\" y=\"66\" width=\"40\" height=\"5\" rx=\"2\" fill=\"#E6BE98\"/>\n    <rect x=\"26\" y=\"84\" width=\"40\" height=\"5\" rx=\"2\" fill=\"#E6BE98\"/>\n    <rect x=\"26\" y=\"102\" width=\"40\" height=\"5\" rx=\"2\" fill=\"#E6BE98\"/>\n    <!-- DIFF 2: Missing 5th rung in B at (46, 122) -->\n    \n    <rect x=\"26\" y=\"138\" width=\"40\" height=\"5\" rx=\"2\" fill=\"#E6BE98\"/>\n    <rect x=\"26\" y=\"156\" width=\"40\" height=\"5\" rx=\"2\" fill=\"#E6BE98\"/>\n  </g>\n\n  <!-- Horse Poster on Wall -->\n  <g transform=\"translate(96,52)\">\n    <rect width=\"62\" height=\"54\" rx=\"6\" fill=\"#FFFDF9\" stroke=\"#F596BE\" stroke-width=\"2.5\"/>\n    <rect x=\"5\" y=\"5\" width=\"52\" height=\"44\" rx=\"4\" fill=\"#EAFCF6\"/>\n    <!-- Mini cute horse silhouette -->\n    <ellipse cx=\"30\" cy=\"31\" rx=\"13\" ry=\"8\" fill=\"#C9946F\"/>\n    <rect x=\"21\" y=\"35\" width=\"3.5\" height=\"10\" rx=\"1.5\" fill=\"#B57D58\"/>\n    <rect x=\"35\" y=\"35\" width=\"3.5\" height=\"10\" rx=\"1.5\" fill=\"#B57D58\"/>\n    <path d=\"M 20 29 L 15 19 L 23 20 L 26 27 Z\" fill=\"#C9946F\"/>\n    <circle cx=\"17\" cy=\"21\" r=\"1.2\" fill=\"#332944\"/>\n    <!-- DIFF 3: Golden Star (A) vs Pink Heart/Circle (B) on poster corner at (144, 65) -->\n    <circle cx='47' cy='14' r='5' fill='#FF8AB8'/>\n  </g>\n\n  <!-- Trophy Shelf (Right) -->\n  <g transform=\"translate(322,50)\">\n    <rect x=\"0\" y=\"34\" width=\"80\" height=\"7\" rx=\"3\" fill=\"#D5A67E\" stroke=\"#B2815B\" stroke-width=\"1.5\"/>\n    <!-- Left trophy -->\n    <rect x=\"10\" y=\"29\" width=\"12\" height=\"5\" rx=\"1\" fill=\"#8C6AD6\"/>\n    <path d=\"M 11 15 L 21 15 L 19 26 L 13 26 Z\" fill=\"#FFD166\" stroke=\"#C99310\" stroke-width=\"1.5\"/>\n    <rect x=\"14.5\" y=\"26\" width=\"3\" height=\"3\" fill=\"#C99310\"/>\n    <!-- DIFF 4: Middle tall trophy Gold (A) vs Mint-Silver (B) at (362, 66) -->\n    <rect x=\"33\" y=\"29\" width=\"14\" height=\"5\" rx=\"1\" fill=\"#8C6AD6\"/>\n    <path d=\"M 33 10 L 47 10 L 44 26 L 36 26 Z\" fill=\"#9FE6D0\" stroke=\"#1F7D63\" stroke-width=\"1.6\"/>\n    <rect x=\"38.5\" y=\"26\" width=\"3\" height=\"3\" fill=\"#1F7D63\"/>\n    <!-- Right trophy -->\n    <rect x=\"58\" y=\"29\" width=\"12\" height=\"5\" rx=\"1\" fill=\"#8C6AD6\"/>\n    <path d=\"M 59 16 L 69 16 L 67 26 L 61 26 Z\" fill=\"#FFD166\" stroke=\"#C99310\" stroke-width=\"1.5\"/>\n    <rect x=\"62.5\" y=\"26\" width=\"3\" height=\"3\" fill=\"#C99310\"/>\n  </g>\n\n  <!-- Pastel Gym Mat (under balance beam) -->\n  <g>\n    <polygon points=\"105,212 315,212 332,238 88,238\" fill=\"#D6C4FA\" stroke=\"#9B7BE8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n    <rect x=\"88\" y=\"238\" width=\"244\" height=\"9\" rx=\"3\" fill=\"#B89CF5\" stroke=\"#8C6AD6\" stroke-width=\"2\"/>\n  </g>\n\n  <!-- Balance Beam (Schwebebalken) -->\n  <g>\n    <!-- Left leg -->\n    <rect x=\"142\" y=\"156\" width=\"12\" height=\"62\" rx=\"3\" fill=\"#E8E0F5\" stroke=\"#9B7BE8\" stroke-width=\"2\"/>\n    <rect x=\"132\" y=\"214\" width=\"32\" height=\"7\" rx=\"3\" fill=\"#B89CF5\"/>\n    <!-- Right leg -->\n    <rect x=\"266\" y=\"156\" width=\"12\" height=\"62\" rx=\"3\" fill=\"#E8E0F5\" stroke=\"#9B7BE8\" stroke-width=\"2\"/>\n    <rect x=\"256\" y=\"214\" width=\"32\" height=\"7\" rx=\"3\" fill=\"#B89CF5\"/>\n    <!-- DIFF 5: Decorative bow/stripe on right beam leg (present in A, missing in B) at (272, 185) -->\n    \n    <!-- Main Beam -->\n    <rect x=\"116\" y=\"142\" width=\"188\" height=\"16\" rx=\"5\" fill=\"#F6D5B0\" stroke=\"#C69464\" stroke-width=\"2.5\"/>\n  </g>\n\n  <!-- Cute Gymnast doing a straight Handstand on the Balance Beam! -->\n  <g transform=\"translate(210,142)\">\n    <!-- Hands & Arms -->\n    <rect x=\"-10\" y=\"-28\" width=\"6\" height=\"28\" rx=\"3\" fill=\"#FFD9C0\" stroke=\"#D9A182\" stroke-width=\"1.2\"/>\n    <rect x=\"4\" y=\"-28\" width=\"6\" height=\"28\" rx=\"3\" fill=\"#FFD9C0\" stroke=\"#D9A182\" stroke-width=\"1.2\"/>\n    <!-- Head & Ponytail -->\n    <circle cx=\"0\" cy=\"-22\" r=\"8.5\" fill=\"#FFD9C0\" stroke=\"#D9A182\" stroke-width=\"1.2\"/>\n    <path d=\"M -8 -24 Q -14 -14 -9 -6\" fill=\"none\" stroke=\"#8C5E3C\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <circle cx=\"-10\" cy=\"-23\" r=\"2.5\" fill=\"#FF8AB8\"/>\n    <!-- Leotard Torso (Pastel Rose/Lilac) -->\n    <path d=\"M -9 -28 L 9 -28 L 7 -54 L -7 -54 Z\" fill=\"#FF8AB8\" stroke=\"#D1588D\" stroke-width=\"1.5\"/>\n    <!-- Straight Legs in perfect handstand! -->\n    <rect x=\"-6\" y=\"-86\" width=\"5.5\" height=\"34\" rx=\"2.5\" fill=\"#FFD9C0\" stroke=\"#D9A182\" stroke-width=\"1.2\"/>\n    <rect x=\"0.5\" y=\"-86\" width=\"5.5\" height=\"34\" rx=\"2.5\" fill=\"#FFD9C0\" stroke=\"#D9A182\" stroke-width=\"1.2\"/>\n  </g>\n\n  <!-- Chalk Bucket (Magnesia-Eimer) Left Foreground -->\n  <g transform=\"translate(30,192)\">\n    <path d=\"M 6 12 L 42 12 L 38 48 L 10 48 Z\" fill=\"#FFFFFF\" stroke=\"#9B7BE8\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n    <ellipse cx=\"24\" cy=\"12\" rx=\"18\" ry=\"5\" fill=\"#F0EBFA\" stroke=\"#9B7BE8\" stroke-width=\"2\"/>\n    <!-- Chalk mound -->\n    <ellipse cx=\"24\" cy=\"10\" rx=\"12\" ry=\"4\" fill=\"#FFFFFF\"/>\n    <!-- DIFF 6: Floating white chalk puff above bucket (A) vs none (B) at (54, 186) -->\n    \n  </g>\n\n  <!-- Rhythmic Gymnastics Ribbon Stick (Right Foreground) -->\n  <g transform=\"translate(340,198)\">\n    <!-- Ribbon swirl -->\n    <path d=\"M 14 26 Q 32 8 48 20 Q 60 30 42 42 Q 26 50 56 46\" fill=\"none\" stroke=\"#6CD5B7\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n    <!-- Stick -->\n    <line x1=\"0\" y1=\"42\" x2=\"18\" y2=\"24\" stroke=\"#8C6AD6\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  </g>\n\n  <!-- Dynamic markers overlay -->\n  <g class=\"diff-overlay\"></g>\n</svg>",
+    "differences": [
+      {
+        "id": "clock",
+        "label": "Die Uhrzeit an der Hallenuhr (3 Uhr vs. 9 Uhr)",
+        "x": 205,
+        "y": 42,
+        "r": 22
+      },
+      {
+        "id": "rung",
+        "label": "Die fehlende Sprosse an der Sprossenwand",
+        "x": 46,
+        "y": 122,
+        "r": 22
+      },
+      {
+        "id": "poster",
+        "label": "Stern vs. rosa Punkt auf dem Pferde-Poster",
+        "x": 144,
+        "y": 65,
+        "r": 20
+      },
+      {
+        "id": "trophy",
+        "label": "Der mittlere Pokal auf dem Regal (Gold vs. Mint)",
+        "x": 362,
+        "y": 66,
+        "r": 22
+      },
+      {
+        "id": "beam",
+        "label": "Die bunten Streifen an der rechten Balken-Stütze",
+        "x": 272,
+        "y": 185,
+        "r": 22
+      },
+      {
+        "id": "chalk",
+        "label": "Das weiße Magnesia-Wölkchen über dem Kreide-Eimer",
+        "x": 54,
+        "y": 188,
+        "r": 22
+      },
+      {
+        "id": "ribbon",
+        "label": "Die Farbe des Gymnastik-Bandes (Rosé vs. Mint)",
+        "x": 378,
+        "y": 226,
+        "r": 24
+      }
+    ]
+  }
+}

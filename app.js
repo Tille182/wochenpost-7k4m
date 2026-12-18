@@ -37,10 +37,14 @@
         readArticles: [],
         foundWords: [],
         foundDiffs: [],
-        stars: { wordsearch: false, spotdiff: false }
+        stars: { wordsearch: false, spotdiff: false },
+        votes: {},
+        wish: ""
       };
       saveProgress(data);
     }
+    if (!data.issues[issueId].votes) data.issues[issueId].votes = {};
+    if (typeof data.issues[issueId].wish !== "string") data.issues[issueId].wish = "";
     return data.issues[issueId];
   }
 
@@ -51,9 +55,13 @@
         readArticles: [],
         foundWords: [],
         foundDiffs: [],
-        stars: { wordsearch: false, spotdiff: false }
+        stars: { wordsearch: false, spotdiff: false },
+        votes: {},
+        wish: ""
       };
     }
+    if (!data.issues[issueId].votes) data.issues[issueId].votes = {};
+    if (typeof data.issues[issueId].wish !== "string") data.issues[issueId].wish = "";
     mutator(data.issues[issueId]);
     saveProgress(data);
     return data.issues[issueId];
@@ -158,6 +166,17 @@
       .replace(/"/g, "&quot;");
   }
 
+  function renderFeedbackRow(itemKey, state) {
+    const vote = (state.votes && state.votes[itemKey]) || "";
+    return `
+      <div class="feedback-row">
+        <span class="feedback-label">Wie fandest du das?</span>
+        <button type="button" class="vote-btn ${vote === "more" ? "active-more" : ""}" data-vote-key="${escapeHtml(itemKey)}" data-vote-val="more">👍 Mehr davon</button>
+        <button type="button" class="vote-btn ${vote === "less" ? "active-less" : ""}" data-vote-key="${escapeHtml(itemKey)}" data-vote-val="less">👎 Weniger davon</button>
+      </div>
+    `;
+  }
+
   function renderArticle(article, state) {
     const isRead = state.readArticles.includes(article.id);
     const theme = article.theme || "lilac";
@@ -187,6 +206,7 @@
             <span>${isRead ? "✓ Gelesen!" : "○ Als gelesen abhaken"}</span>
           </button>
         </div>
+        ${renderFeedbackRow(article.id, state)}
       </article>
     `;
   }
@@ -225,6 +245,7 @@
       }
     });
 
+    const cols = ws.grid[0].length;
     return `
       <section class="puzzle-card theme-lilac" id="rubrik-wortsuche">
         <div class="card-kicker kicker-lilac">🔤 Rätsel 1 · Wortsuche</div>
@@ -234,7 +255,7 @@
         </div>
         <p class="puzzle-help">${escapeHtml(ws.instructions)}</p>
         <div class="word-bank" id="ws-word-bank">${wordChips}</div>
-        <div class="ws-grid" id="ws-grid" style="grid-template-columns: repeat(${ws.grid[0].length}, 1fr);">${gridHtml}</div>
+        <div class="ws-grid ${cols >= 10 ? "ws-large" : ""}" id="ws-grid" style="grid-template-columns: repeat(${cols}, 1fr);">${gridHtml}</div>
         <div class="puzzle-actions">
           <button type="button" class="hint-btn" id="ws-hint-btn">💡 Kleiner Tipp</button>
           <span class="source-tag" id="ws-selection-hint">Tippe erst den Anfang, dann das Ende eines Wortes.</span>
@@ -242,6 +263,7 @@
         <div class="star-banner" id="ws-star-banner" ${solved ? "" : "hidden"}>
           ⭐ Mega! Alle ${totalWords} Wörter gefunden – du hast dir 1 Sammel-Stern verdient!
         </div>
+        ${renderFeedbackRow("puzzle-wordsearch", state)}
       </section>
     `;
   }
@@ -258,7 +280,7 @@
       const cells = getLineCells(entry.start[0], entry.start[1], entry.end[0], entry.end[1]) || [];
       cells.forEach(([r, c]) => {
         const btn = gridEl.querySelector(`.ws-cell[data-r="${r}"][data-c="${c}"]`);
-        if (btn) btn.classList.add(`found-${idx % 6}`);
+        if (btn) btn.classList.add(`found-${idx % 8}`);
       });
     });
   }
@@ -295,7 +317,7 @@
       wsStartCell = null;
 
       if (!cells) {
-        document.getElementById("ws-selection-hint").textContent = "Wörter liegen gerade (waagerecht oder senkrecht). Versuch’s nochmal!";
+        document.getElementById("ws-selection-hint").textContent = "Wörter liegen gerade (waagerecht, senkrecht oder diagonal). Versuch’s nochmal!";
         return;
       }
 
@@ -583,6 +605,7 @@
         <div class="star-banner" id="diff-star-banner" ${solved ? "" : "hidden"}>
           ⭐ Adlerauge! Alle ${total} Unterschiede entdeckt – du hast dir 1 Sammel-Stern verdient!
         </div>
+        ${renderFeedbackRow("puzzle-spotdiff", state)}
       </section>
     `;
   }
@@ -675,7 +698,7 @@
             statusEl.classList.add("solved");
             document.getElementById("diff-star-banner").hidden = false;
             launchConfetti();
-            showToast("🎉 Alle 5 Unterschiede gefunden! +1 Sammel-Stern!");
+            showToast(`🎉 Alle ${diffData.differences.length} Unterschiede gefunden! +1 Sammel-Stern!`);
           }
           updateHeaderStats();
         } else {
@@ -690,11 +713,119 @@
         const state = getIssueState(currentIssue.id);
         const nextMissing = diffData.differences.find((d) => !state.foundDiffs.includes(d.id));
         if (!nextMissing) {
-          showToast("Du hast schon alle 5 Unterschiede gefunden! ⭐");
+          showToast(`Du hast schon alle ${diffData.differences.length} Unterschiede gefunden! ⭐`);
           return;
         }
         redrawDiffOverlays(nextMissing.id);
         document.getElementById("diff-feedback").textContent = `Tipp: Schau mal beim rosa Kreis genau hin! 💡`;
+      });
+    }
+  }
+
+  function buildFeedbackText(issue, state) {
+    const labelMap = {};
+    issue.articles.forEach((a) => {
+      labelMap[a.id] = `${a.kicker.replace(/^[^\wÄÖÜäöüß]+/, "").trim()} (${a.title})`;
+    });
+    labelMap["puzzle-wordsearch"] = "Rätsel 1: Wortsuche";
+    labelMap["puzzle-spotdiff"] = "Rätsel 2: Suchbild";
+
+    const more = [];
+    const less = [];
+    Object.entries(state.votes || {}).forEach(([key, val]) => {
+      const label = labelMap[key] || key;
+      if (val === "more") more.push(label);
+      if (val === "less") less.push(label);
+    });
+
+    const lines = [`Feedback zu Hufschlag & Handstand (Ausgabe #${issue.number}):`];
+    lines.push(more.length ? `👍 Mehr davon:\n- ${more.join("\n- ")}` : "👍 Mehr davon: (noch nichts gewählt)");
+    if (less.length) {
+      lines.push(`👎 Weniger davon:\n- ${less.join("\n- ")}`);
+    }
+    if (state.wish && state.wish.trim()) {
+      lines.push(`✨ Wunsch für nächste Woche: ${state.wish.trim()}`);
+    }
+    return lines.join("\n\n");
+  }
+
+  function renderFeedbackSection(issue, state) {
+    return `
+      <section class="feedback-card" id="rubrik-feedback">
+        <div class="card-kicker kicker-rose">💌 Chefredakteurin-Feedback</div>
+        <h2 class="story-title">Wovon willst du nächste Woche mehr?</h2>
+        <p class="puzzle-help">Tippe oben bei den Artikeln &amp; Rätseln einfach auf 👍 oder 👎 – hier entsteht automatisch deine Rückmeldung für Papa!</p>
+        <div class="feedback-summary" id="feedback-summary">${escapeHtml(buildFeedbackText(issue, state))}</div>
+        <label for="wish-input" class="feedback-label" style="display:block;margin-bottom:6px;">Dein Thema- oder Rätselwunsch für die nächste Ausgabe (optional):</label>
+        <textarea id="wish-input" class="wish-input" placeholder="z. B. Mehr über Springreiten, Flickflack-Tipps oder noch schwerere Suchbilder …">${escapeHtml(state.wish || "")}</textarea>
+        <button type="button" id="copy-feedback-btn" class="copy-feedback-btn">📋 Feedback für Papa kopieren</button>
+      </section>
+    `;
+  }
+
+  function setupFeedbackEvents(issue) {
+    const refreshSummary = () => {
+      const el = document.getElementById("feedback-summary");
+      if (el) el.textContent = buildFeedbackText(issue, getIssueState(issue.id));
+    };
+
+    document.querySelectorAll("[data-vote-key]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const key = btn.dataset.voteKey;
+        const val = btn.dataset.voteVal;
+        let activeVal = "";
+        updateIssueState(issue.id, (st) => {
+          if (st.votes[key] === val) {
+            delete st.votes[key];
+            activeVal = "";
+          } else {
+            st.votes[key] = val;
+            activeVal = val;
+          }
+        });
+        document.querySelectorAll(`[data-vote-key="${key}"]`).forEach((b) => {
+          b.classList.toggle("active-more", activeVal === "more" && b.dataset.voteVal === "more");
+          b.classList.toggle("active-less", activeVal === "less" && b.dataset.voteVal === "less");
+        });
+        refreshSummary();
+        showToast(activeVal === "more" ? "👍 Gemerkt: Mehr davon!" : activeVal === "less" ? "👎 Gemerkt: Weniger davon!" : "Auswahl aufgehoben");
+      });
+    });
+
+    const wishEl = document.getElementById("wish-input");
+    if (wishEl) {
+      wishEl.addEventListener("input", () => {
+        updateIssueState(issue.id, (st) => {
+          st.wish = wishEl.value;
+        });
+        refreshSummary();
+      });
+    }
+
+    const copyBtn = document.getElementById("copy-feedback-btn");
+    if (copyBtn) {
+      copyBtn.addEventListener("click", async () => {
+        const text = buildFeedbackText(issue, getIssueState(issue.id));
+        let copied = false;
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(text);
+            copied = true;
+          }
+        } catch (_) {}
+        if (!copied) {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            copied = document.execCommand("copy");
+          } catch (_) {}
+          ta.remove();
+        }
+        showToast(copied ? "📋 Kopiert! Du kannst es Papa jetzt z. B. in Signal schicken." : "Zeig Papa einfach kurz die Box hier oben! 💌");
       });
     }
   }
@@ -712,8 +843,9 @@
     const articlesHtml = issue.articles.map((a) => renderArticle(a, state)).join("");
     const wsHtml = renderWordSearchSection(issue.wordSearch, state);
     const diffHtml = renderSpotDiffSection(issue.spotDifference, state);
+    const fbHtml = renderFeedbackSection(issue, state);
 
-    container.innerHTML = articlesHtml + wsHtml + diffHtml;
+    container.innerHTML = articlesHtml + wsHtml + diffHtml + fbHtml;
 
     // Bind "Gelesen" buttons
     container.querySelectorAll("[data-toggle-read]").forEach((btn) => {
@@ -751,6 +883,7 @@
 
     setupWordSearchEvents();
     setupSpotDiffEvents();
+    setupFeedbackEvents(issue);
     updateHeaderStats();
   }
 
