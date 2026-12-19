@@ -1,0 +1,334 @@
+{
+  "id": "ausgabe-03",
+  "number": 3,
+  "dateLabel": "Samstag, 19. Dezember 2026 · Sonderausgabe",
+  "tagline": "Samstags-Sonderausgabe! 6 Artikel, Profi-Quiz, 11×11-Wortsuche, Winter-Suchbild & dein eigenes Galopp-Spiel!",
+  "articles": [
+    {
+      "id": "art-goodnews-3a",
+      "anchor": "rubrik-goodnews",
+      "theme": "mint",
+      "kicker": "🌌 Gute Nachrichten · Weltraum (logo!-Style)",
+      "title": "Angekommen am Merkur! Raumsonde BepiColombo teilt sich in zwei Forscher-Schiffe",
+      "lead": "Nach einer gigantischen Reise von rund zehn Milliarden Kilometern durch unser Sonnensystem ist es endlich so weit: Europas und Japans Merkur-Mission hat ihr Ziel erreicht!",
+      "paragraphs": [
+        "Jahrelang flogen zwei Raumfahrzeuge Huckepack zusammen durch das All – immer näher an die Sonne heran, vorbei an Erde, Venus und Merkur. Jetzt haben sich der europäische Orbiter (MPO) und der japanische Orbiter (Mio) erfolgreich voneinander getrennt und umkreisen den sonnennächsten Planeten auf zwei eigenen Bahnen.",
+        "Und noch ein riesiger Weltraum-Erfolg aus dem Dezember 2026: Die Europäische Weltraumorganisation (ESA) hat die bisher größte Sternenkarte des Weltraumteleskops Gaia veröffentlicht. Über zehn Jahre lang hat Gaia den Himmel vermessen – die Karte hilft Forscherinnen und Forschern weltweit, Milliarden Sterne und fremde Planeten noch genauer zu verstehen."
+      ],
+      "funFactTitle": "Schon gewusst?",
+      "funFact": "Obwohl Merkur der Sonne am nächsten ist, kann es auf seiner Nachtseite eisig kalt werden – bis zu minus 180 Grad Celsius, weil er fast keine schützende Luftschicht hat!",
+      "source": "DLR / ESA / Spektrum"
+    },
+    {
+      "id": "art-goodnews-3b",
+      "anchor": "rubrik-goodnews-tiere",
+      "theme": "mint",
+      "kicker": "🐾 Gute Nachrichten · Tierwelt",
+      "title": "Seltene Entdeckung in den Bergen – und zwei gerettete Bären kehren in die Freiheit zurück!",
+      "lead": "Manchmal versteckt die Natur Überraschungen direkt vor unserer Nase – selbst an Orten, die Forscher schon lange kennen.",
+      "paragraphs": [
+        "In den Bergen von Colorado (USA) haben Biologinnen und Biologen eine bisher völlig unbekannte, winzige Spitzmausart entdeckt. Es ist das erste Mal seit über 80 Jahren, dass in den USA eine ganz neue Landsäugetierart anhand frischer Funde beschrieben wurde!",
+        "Und noch eine wunderschöne Tiergeschichte zum Jahresende: Zwei verwaiste Kragenbären namens Duli und Atsu wurden in Indien monatelang von Tierschützern liebevoll aufgepäppelt, lernten wieder selbst Futter zu suchen – und durften jetzt endlich gesund zurück in die freie Wildnis spazieren."
+      ],
+      "funFactTitle": "Gute-Laune-Fakt",
+      "funFact": "Weltweit entdecken Naturforscherinnen und Naturforscher jedes Jahr noch Tausende neue Tier- und Pflanzenarten – unsere Erde steckt voller unentdeckter Wunder!",
+      "source": "IFAW / University of Colorado"
+    },
+    {
+      "id": "art-pferde-3",
+      "anchor": "rubrik-pferde-turnen",
+      "theme": "lilac",
+      "kicker": "🐴 Pferde-Ecke · Winter- & Körper-Wissen",
+      "title": "Eingebaute Daunenjacke & Steh-Riegel: Zwei geniale Superkräfte der Pferde!",
+      "lead": "Warum fallen Pferde beim Schlafen im Stehen nicht um – und wieso frieren sie draußen im Schnee oft viel weniger als wir?",
+      "paragraphs": [
+        "Superkraft 1 – Der eingebaute Klick-Riegel: Pferde haben in den Beinen ein cleveres System aus Sehnen und Bändern (die sogenannte Spannsägenkonstruktion). Damit können sie ihre Knie- und Sprunggelenke fast ohne Muskelkraft „einrasten“ lassen und gemütlich im Stehen dösen! Für den echten Tiefschlaf mit Träumen legen sie sich aber trotzdem jeden Tag kurz ganz entspannt auf die Seite, während ein Freund aus der Herde Wache hält.",
+        "Superkraft 2 – Das flauschige Winterfell: Wenn es kalt wird, stellen Pferde ihre dichten Winterhaare winzig klein auf und schließen dazwischen ein warmes Luftpolster ein – genau wie eine echte Daunenjacke. Manchmal bleibt sogar Schnee auf ihrem Rücken liegen, ohne zu schmelzen, weil kaum Körperwärme nach außen entweicht!"
+      ],
+      "funFactTitle": "Ohren-Radar",
+      "funFact": "Pferde können jedes Ohr einzeln um rund 180 Grad drehen – so hören sie gleichzeitig, was vor ihnen auf dem Reitplatz passiert und wer hinter ihnen die Stalltür öffnet!",
+      "source": "Pferdebiologie"
+    },
+    {
+      "id": "art-turnen-3",
+      "anchor": "rubrik-turnen",
+      "theme": "lilac",
+      "kicker": "🤸‍♀️ Turn-Ecke · Profi-Level Balken",
+      "title": "Handstand auf 10 Zentimetern: 4 echte Profi-Tricks für den Schwebebalken!",
+      "lead": "Am Boden sitzen Handstand und Schweizer schon richtig sicher? Dann kommt die Königsdisziplin: ein offizieller Schwebebalken ist nur 10 Zentimeter breit – kaum breiter als dein Smartphone!",
+      "paragraphs": [
+        "Auf dem Balken entscheidet nicht nur Kraft, sondern eiskalte Ruhe und der richtige Griff. Wichtig: Übe neue Balken-Elemente am hohen Balken immer mit dicken Matten und mit Trainerin oder Hilfestellung!"
+      ],
+      "bullets": [
+        "Trick 1 – Der Klammer-Griff: Deine Daumen liegen oben/vorne auf dem Balken, die anderen Finger greifen seitlich um die Kante herum. So spürst du jeden Millimeter Seiten-Wackler sofort und fängst ihn aus den Handgelenken ab.",
+        "Trick 2 – Boden-Linien-Test: Klebe dir zu Hause oder in der Halle eine 10 cm breite Linie ab (oder nutze eine Mattenkante). Erst wenn dort 5 Handstände hintereinander ohne Abrutschen stehen, geht es ab aufs Gerät!",
+        "Trick 3 – Ruhiger Blickpunkt: Fixiere genau einen Punkt zwischen deinen Händen auf dem Balken und bewege den Kopf nicht – denn wohin der Kopf guckt, kippt oft die Hüfte hinterher.",
+        "Trick 4 – Kraft statt Schwung: Weil du den Schweizer schon beherrschst, hast du einen riesigen Vorteil! Drücke dich lieber etwas ruhiger und kontrollierter hoch, statt mit zu viel Anlauf-Schwung überzuschießen."
+      ],
+      "funFactTitle": "Olympia-Wissen",
+      "funFact": "Ein Wettkampf-Schwebebalken ist exakt 5 Meter lang, 1,25 Meter hoch und nur 10 Zentimeter breit – und Profis turnen darauf sogar Rückwärts-Saltos!",
+      "source": "Gerätturn-Technik (FIG-Maße)"
+    },
+    {
+      "id": "art-rekord-3",
+      "anchor": "rubrik-rekord",
+      "theme": "rose",
+      "kicker": "❄️ Verrückter Winter-Weltrekord",
+      "title": "37,21 Meter hoch: „Olympia“, die größte Schneefrau der Welt – mit Skiern als Wimpern!",
+      "lead": "Stell dir eine Schneefrau vor, die so hoch ist wie ein zehnstöckiges Hochhaus – und erst mitten im Sommer wieder wegschmilzt!",
+      "paragraphs": [
+        "Im kleinen Ort Bethel im US-Bundesstaat Maine taten sich Hunderte Freiwillige zusammen und bauten aus geschätzten 6.000 Tonnen Schnee die gewaltige Schneefrau „Olympia“ – mit offiziellen 37,21 Metern Höhe hält sie bis heute den Guinness-Weltrekord als größte Schneefigur der Welt!",
+        "Die Deko war mindestens genauso verrückt wie die Größe: Als Arme steckten zwei fast 9 Meter lange Tannenbäume in ihren Schultern, als Knöpfe dienten riesige Lkw-Reifen, als Schal ein knapp 40 Meter langer Stoffstreifen – und ihre Wimpern bestanden aus acht Paar echten Abfahrts-Skiern!"
+      ],
+      "funFactTitle": "Sommer-Schneefrau",
+      "funFact": "Weil der gigantische Schneeberg so fest zusammengepresst war, dauerte es nach dem Winter bis in den Juli hinein, bis auch das letzte Stück von Olympia geschmolzen war!",
+      "source": "Guinness World Records"
+    },
+    {
+      "id": "art-samstag-3",
+      "anchor": "rubrik-samstag",
+      "theme": "rose",
+      "kicker": "☕ Samstags-Extra · 3 Staun-Fakten",
+      "title": "3 verblüffende Fakten zum Weitererzählen beim Samstags-Frühstück",
+      "lead": "Perfekt zum Angeben am Frühstückstisch – wusstest du schon diese drei verrückten Dinge?",
+      "bullets": [
+        "Schneeflocken sind immer sechseckig: Weil sich Wassermoleküle beim Gefrieren in winzigen Sechsecken anordnen, hat fast jeder echte Schneekristall sechs Arme – und trotzdem wächst jede Flocke auf ihrem Weg zur Erde völlig einzigartig.",
+        "Ein Oktopus hat drei Herzen und blaues Blut: Zwei Herzen pumpen das Blut zu den Kiemen, das dritte durch den Rest des Körpers – und statt Eisen sorgt Kupfer dafür, dass das Blut blau schimmert.",
+        "Pferde-Zähne wachsen fast das ganze Leben weiter: Weil Pferde stundenlang hartes Heu und Gras mahlen, schieben sich ihre Zähne langsam nach – deshalb können Tierärzte am Gebiss sogar das ungefähre Alter eines Pferdes ablesen!"
+      ],
+      "source": "Natur- & Tierwissen"
+    }
+  ],
+  "miniGame": {
+    "title": "Galopp-Parcours: Spring über die Hindernisse!",
+    "description": "Öffne das eigene Vollbild-Spielfenster! Lass dein Pastell-Pony per Antippen über Turn-Kästen und Hindernisse springen (2× tippen = Salto-Doppelsprung!), sammle Hufeisen & Sterne und knacke 120 Punkte für einen Bonus-Stern!",
+    "targetScore": 120
+  },
+  "quiz": {
+    "title": "Das große Samstags-Profi-Quiz (5 Fragen)",
+    "instructions": "Teste dein Wissen rund um Pferde, Gerätturnen & die Nachrichten von heute! Ab 4 von 5 Richtigen wartet 1 Bonus-Sammel-Stern plus Konfetti!",
+    "minCorrectForStar": 4,
+    "questions": [
+      {
+        "id": "q1",
+        "question": "Wie breit ist ein offizieller Wettkampf-Schwebebalken im Gerätturnen?",
+        "options": [
+          "10 Zentimeter",
+          "15 Zentimeter",
+          "20 Zentimeter"
+        ],
+        "correctIndex": 0,
+        "explanation": "Genau 10 Zentimeter – also kaum breiter als ein Smartphone! Dafür ist er ganze 5 Meter lang."
+      },
+      {
+        "id": "q2",
+        "question": "Zu welchem Planeten ist die Raumsonde BepiColombo rund 10 Milliarden Kilometer weit gereist?",
+        "options": [
+          "Mars",
+          "Merkur",
+          "Saturn"
+        ],
+        "correctIndex": 1,
+        "explanation": "BepiColombo erforscht den Merkur – den innersten Planeten unseres Sonnensystems!"
+      },
+      {
+        "id": "q3",
+        "question": "Warum fallen Pferde nicht um, wenn sie im Stehen schlafen?",
+        "options": [
+          "Sie klemmen sich an die Stallwand",
+          "Sie haben ein Sehnen- und Bänder-Riegelsystem in den Beinen",
+          "Sie schlafen immer nur 2 Minuten"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dank der Spannsägenkonstruktion können Pferde ihre Beine fast ohne Muskelkraft verriegeln und entspannt dösen."
+      },
+      {
+        "id": "q4",
+        "question": "Woraus bestanden die Wimpern der 37,21 Meter hohen Weltrekord-Schneefrau „Olympia“?",
+        "options": [
+          "Aus großen Besen",
+          "Aus acht Paar echten Skiern",
+          "Aus Tannenästen"
+        ],
+        "correctIndex": 1,
+        "explanation": "Acht Paar alte Abfahrts-Skier aus einem Skigebiet wurden als riesige Wimpern eingesetzt!"
+      },
+      {
+        "id": "q5",
+        "question": "Wie viele Herzen hat ein Oktopus?",
+        "options": [
+          "1 Herz",
+          "2 Herzen",
+          "3 Herzen"
+        ],
+        "correctIndex": 2,
+        "explanation": "Ein Oktopus besitzt ganze drei Herzen – und dazu noch blaues Blut!"
+      }
+    ]
+  },
+  "wordSearch": {
+    "title": "Samstags-Wortsuche (11×11): 8 neue Profi-Begriffe!",
+    "instructions": "Profi-Level: Alle 8 Wörter verstecken sich waagerecht, senkrecht, DIAGONAL oder RÜCKWÄRTS im Gitter. Tippe zuerst den Anfangs- und dann den Endbuchstaben an!",
+    "grid": [
+      "VOLTIGIEREN",
+      "RUMVSSLTFKE",
+      "RAZVFGMRRAG",
+      "EFDPRTVEDNA",
+      "TLSWFNDIHDA",
+      "FPKMELUDHAW",
+      "LRHRANDAARD",
+      "AOUTDGDNPEN",
+      "HLSTCPCEIVA",
+      "WINTERFELLT",
+      "ZTALPGNIRPS"
+    ],
+    "words": [
+      {
+        "word": "VOLTIGIEREN",
+        "start": [
+          0,
+          0
+        ],
+        "end": [
+          0,
+          10
+        ]
+      },
+      {
+        "word": "SPRINGPLATZ",
+        "start": [
+          10,
+          10
+        ],
+        "end": [
+          10,
+          0
+        ]
+      },
+      {
+        "word": "STANDWAAGE",
+        "start": [
+          10,
+          10
+        ],
+        "end": [
+          1,
+          10
+        ]
+      },
+      {
+        "word": "WINTERFELL",
+        "start": [
+          9,
+          0
+        ],
+        "end": [
+          9,
+          9
+        ]
+      },
+      {
+        "word": "RADWENDE",
+        "start": [
+          1,
+          0
+        ],
+        "end": [
+          8,
+          7
+        ]
+      },
+      {
+        "word": "STALDER",
+        "start": [
+          8,
+          2
+        ],
+        "end": [
+          2,
+          8
+        ]
+      },
+      {
+        "word": "KANDARE",
+        "start": [
+          1,
+          9
+        ],
+        "end": [
+          7,
+          9
+        ]
+      },
+      {
+        "word": "HALFTER",
+        "start": [
+          8,
+          0
+        ],
+        "end": [
+          2,
+          0
+        ]
+      }
+    ]
+  },
+  "spotDifference": {
+    "title": "Am Winter-Reiterhof: Finde alle 7 Unterschiede!",
+    "instructions": "Adleraugen-Challenge im Schnee! Zwischen Bild A und Bild B verstecken sich 7 feine Unterschiede. Tippe direkt auf jede Stelle, die anders ist – oben oder unten!",
+    "scene": "winter_03",
+    "svgA": "<svg class=\"diff-svg\" data-variant=\"A\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Winter-Reiterhof Suchbild A\">\n  <defs>\n    <linearGradient id=\"wsky-A\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#D7C8FA\"/>\n      <stop offset=\"55%\" stop-color=\"#F6DDF0\"/>\n      <stop offset=\"100%\" stop-color=\"#EEF9FF\"/>\n    </linearGradient>\n    <linearGradient id=\"wsnow-A\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#FFFFFF\"/>\n      <stop offset=\"100%\" stop-color=\"#E7F6FF\"/>\n    </linearGradient>\n  </defs>\n\n  <!-- Pastel Winter Sky -->\n  <rect width=\"420\" height=\"260\" fill=\"url(#wsky-A)\"/>\n\n  <!-- Twinkling Stars -->\n  <g fill=\"#FFF7D1\">\n    <circle cx=\"132\" cy=\"30\" r=\"2.5\"/><circle cx=\"195\" cy=\"22\" r=\"3\"/>\n    <circle cx=\"268\" cy=\"34\" r=\"2.2\"/><circle cx=\"386\" cy=\"28\" r=\"2.8\"/>\n    <circle cx=\"225\" cy=\"52\" r=\"2\"/>\n  </g>\n\n  <!-- DIFF 1: Crescent Moon + Companion Star top-left at (58, 40) -->\n  <g transform=\"translate(58,40)\">\n    <path d=\"M 6 -16 A 16 16 0 1 0 6 16 A 12 12 0 1 1 6 -16 Z\" fill=\"#FFE699\" stroke=\"#F5C84C\" stroke-width=\"1.5\"/>\n    <polygon points='14,-10 16,-5 21,-5 17,-2 18,3 14,0 10,3 11,-2 7,-5 12,-5' fill='#FFE699'/>\n  </g>\n\n  <!-- Snowy Hills -->\n  <path d=\"M0 172 Q125 138 250 164 T420 152 L420 260 L0 260 Z\" fill=\"#EAF7FF\"/>\n  <path d=\"M0 188 Q160 164 300 184 T420 176 L420 260 L0 260 Z\" fill=\"url(#wsnow-A)\"/>\n\n  <!-- Snowy Pine Trees Left -->\n  <g>\n    <rect x=\"31\" y=\"156\" width=\"10\" height=\"26\" rx=\"3\" fill=\"#B58463\"/>\n    <polygon points=\"36,92 10,132 62,132\" fill=\"#7BD6B8\"/>\n    <polygon points=\"36,112 6,160 66,160\" fill=\"#68C8A8\"/>\n    <!-- Snow cap -->\n    <polygon points=\"36,92 25,110 47,110\" fill=\"#FFFFFF\"/>\n    <!-- DIFF 2: Pink Tree-Top Star (A) vs missing (B) at (36, 86) -->\n    <polygon points='36,76 38.5,82 45,82.5 40,86.5 41.5,93 36,89.5 30.5,93 32,86.5 27,82.5 33.5,82' fill='#FF8AB8' stroke='#FFFFFF' stroke-width='1.2'/>\n  </g>\n\n  <!-- Cozy Snowy Stable (Right) -->\n  <g>\n    <rect x=\"288\" y=\"102\" width=\"112\" height=\"78\" rx=\"6\" fill=\"#FFE0EE\" stroke=\"#E09CB9\" stroke-width=\"2.5\"/>\n    <polygon points=\"278,106 344,58 410,106\" fill=\"#B89CF5\" stroke=\"#8C6AD6\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n    <!-- Snow on roof -->\n    <path d=\"M 278 106 L 344 58 L 410 106 L 401 110 L 344 69 L 287 110 Z\" fill=\"#FFFFFF\"/>\n    <!-- Barn Door -->\n    <rect x=\"322\" y=\"132\" width=\"44\" height=\"48\" rx=\"4\" fill=\"#FFF7EE\" stroke=\"#CFA9D9\" stroke-width=\"2.5\"/>\n    <line x1=\"322\" y1=\"132\" x2=\"366\" y2=\"180\" stroke=\"#E0C3EA\" stroke-width=\"2\"/>\n    <line x1=\"366\" y1=\"132\" x2=\"322\" y2=\"180\" stroke=\"#E0C3EA\" stroke-width=\"2\"/>\n    <!-- Fairy lights along eaves -->\n    <path d=\"M 290 108 Q 344 120 398 108\" fill=\"none\" stroke=\"#8C6AD6\" stroke-width=\"1.8\"/>\n    <circle cx=\"304\" cy=\"112\" r=\"4.5\" fill=\"#FF8AB8\"/>\n    <circle cx=\"324\" cy=\"115\" r=\"4.5\" fill=\"#7ADCC3\"/>\n    <!-- DIFF 3: Middle fairy light Yellow (A) vs Purple/Off (B) at (344, 116) -->\n    <circle cx=\"344\" cy=\"116\" r=\"5\" fill=\"#FFD166\"/>\n    <circle cx=\"364\" cy=\"115\" r=\"4.5\" fill=\"#FF8AB8\"/>\n    <circle cx=\"384\" cy=\"112\" r=\"4.5\" fill=\"#7ADCC3\"/>\n  </g>\n\n  <!-- Fence + Birdhouse -->\n  <g fill=\"#FFFFFF\" stroke=\"#D2C4EB\" stroke-width=\"2\">\n    <rect x=\"68\" y=\"164\" width=\"218\" height=\"7\" rx=\"3\"/>\n    <rect x=\"78\" y=\"152\" width=\"10\" height=\"40\" rx=\"3\"/>\n    <rect x=\"162\" y=\"148\" width=\"10\" height=\"44\" rx=\"3\"/>\n    <rect x=\"256\" y=\"152\" width=\"10\" height=\"40\" rx=\"3\"/>\n  </g>\n\n  <!-- Birdhouse on middle fence post -->\n  <g transform=\"translate(152,118)\">\n    <rect x=\"4\" y=\"12\" width=\"22\" height=\"20\" rx=\"3\" fill=\"#FAD2A8\" stroke=\"#C69464\" stroke-width=\"2\"/>\n    <polygon points=\"0,14 15,2 30,14\" fill=\"#FF8AB8\" stroke=\"#D1588D\" stroke-width=\"1.8\"/>\n    <circle cx=\"15\" cy=\"22\" r=\"4\" fill=\"#5D4270\"/>\n    <!-- DIFF 4: Little blue winter bird perched on birdhouse roof (A) vs gone (B) at (168, 115) -->\n    <g transform='translate(17,-3)'><ellipse cx='0' cy='0' rx='6.5' ry='4.5' fill='#79C2F2'/><circle cx='5' cy='-3' r='3.5' fill='#79C2F2'/><polygon points='8,-3 12,-2 8,-0.5' fill='#FFB703'/><circle cx='6' cy='-3.5' r='1' fill='#332944'/></g>\n  </g>\n\n  <!-- Cute Snowman Left-Center -->\n  <g transform=\"translate(106,162)\">\n    <circle cx=\"0\" cy=\"48\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#CFE5F5\" stroke-width=\"2\"/>\n    <circle cx=\"0\" cy=\"18\" r=\"16\" fill=\"#FFFFFF\" stroke=\"#CFE5F5\" stroke-width=\"2\"/>\n    <circle cx=\"0\" cy=\"-4\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#CFE5F5\" stroke-width=\"2\"/>\n    <!-- Eyes & Carrot Nose -->\n    <circle cx=\"-4\" cy=\"-7\" r=\"1.8\" fill=\"#332944\"/>\n    <circle cx=\"4\" cy=\"-7\" r=\"1.8\" fill=\"#332944\"/>\n    <polygon points=\"0,-4 11,-2 0,0\" fill=\"#FF944D\"/>\n    <!-- Pastel Beanie -->\n    <path d=\"M -11 -11 Q 0 -24 11 -11 Z\" fill=\"#B89CF5\" stroke=\"#8C6AD6\" stroke-width=\"1.5\"/>\n    <circle cx=\"0\" cy=\"-21\" r=\"4\" fill=\"#FF8AB8\"/>\n    <!-- Scarf -->\n    <rect x=\"-11\" y=\"5\" width=\"22\" height=\"6\" rx=\"3\" fill=\"#FF8AB8\"/>\n    <rect x=\"4\" y=\"9\" width=\"6\" height=\"14\" rx=\"3\" fill=\"#FF8AB8\"/>\n    <!-- Buttons -->\n    <circle cx=\"0\" cy=\"19\" r=\"2.5\" fill=\"#462B7A\"/>\n    <!-- DIFF 5: Third bottom button on snowman (present in A, missing in B) at (106, 200) -->\n    <circle cx=\"0\" cy=\"29\" r=\"2.5\" fill=\"#462B7A\"/>\n    <circle cx='0' cy='40' r='2.8' fill='#462B7A'/>\n  </g>\n\n  <!-- Pony with Cozy Winter Blanket (Center-Right) -->\n  <g transform=\"translate(174,132)\">\n    <!-- Legs -->\n    <rect x=\"28\" y=\"60\" width=\"10\" height=\"34\" rx=\"4\" fill=\"#C68E68\"/>\n    <rect x=\"44\" y=\"62\" width=\"10\" height=\"32\" rx=\"4\" fill=\"#B57D58\"/>\n    <rect x=\"80\" y=\"60\" width=\"10\" height=\"34\" rx=\"4\" fill=\"#C68E68\"/>\n    <rect x=\"96\" y=\"62\" width=\"10\" height=\"32\" rx=\"4\" fill=\"#B57D58\"/>\n    <!-- Tail -->\n    <path d=\"M 106 46 Q 126 54 118 82 Q 108 76 105 62 Z\" fill=\"#FFF3D6\" stroke=\"#DEC596\" stroke-width=\"1.8\"/>\n    <!-- Body -->\n    <ellipse cx=\"68\" cy=\"50\" rx=\"42\" ry=\"23\" fill=\"#D6A17C\"/>\n    <!-- Winter Blanket -->\n    <path d=\"M 42 28 Q 70 24 98 30 L 96 62 Q 70 67 42 60 Z\" fill=\"#84C5F4\" stroke=\"#4D96CC\" stroke-width=\"2\"/>\n    <!-- DIFF 6: Winter blanket pattern: Yellow Star (A) vs Mint Stripes (B) at (244, 178) -->\n    <polygon points='70,36 73,43 80,43.5 74.5,48 76.5,55 70,51 63.5,55 65.5,48 60,43.5 67,43' fill='#FFE28A'/>\n    <!-- Neck & Head -->\n    <path d=\"M 33 44 L 22 14 L 42 18 L 48 42 Z\" fill=\"#D6A17C\"/>\n    <ellipse cx=\"22\" cy=\"18\" rx=\"16\" ry=\"11\" fill=\"#D6A17C\" transform=\"rotate(-18 22 18)\"/>\n    <ellipse cx=\"9\" cy=\"23\" rx=\"8\" ry=\"6\" fill=\"#F2D2BA\"/>\n    <polygon points=\"24,7 28,-4 34,6\" fill=\"#D6A17C\"/>\n    <path d=\"M 33 9 Q 45 16 45 32 Q 38 26 35 20 Z\" fill=\"#FFF3D6\"/>\n    <circle cx=\"20\" cy=\"15\" r=\"2.7\" fill=\"#332944\"/>\n  </g>\n\n  <!-- Wooden Sled Bottom-Right -->\n  <g transform=\"translate(322,208)\">\n    <!-- Runners -->\n    <path d=\"M 4 28 L 58 28 Q 70 28 70 16\" fill=\"none\" stroke=\"#B2815B\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <line x1=\"16\" y1=\"18\" x2=\"16\" y2=\"28\" stroke=\"#B2815B\" stroke-width=\"3\"/>\n    <line x1=\"48\" y1=\"18\" x2=\"48\" y2=\"28\" stroke=\"#B2815B\" stroke-width=\"3\"/>\n    <rect x=\"6\" y=\"13\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#E3B389\" stroke=\"#B2815B\" stroke-width=\"1.8\"/>\n    <!-- DIFF 7: Wrapped pastel gift box on the sled (present in A, missing in B) at (354, 212) -->\n    <g transform='translate(20,-8)'><rect width='22' height='21' rx='3' fill='#FF8AB8' stroke='#D1588D' stroke-width='1.8'/><line x1='11' y1='0' x2='11' y2='21' stroke='#FFE28A' stroke-width='3.5'/><line x1='0' y1='10' x2='22' y2='10' stroke='#FFE28A' stroke-width='3.5'/></g>\n  </g>\n\n  <!-- Dynamic markers overlay -->\n  <g class=\"diff-overlay\"></g>\n</svg>",
+    "svgB": "<svg class=\"diff-svg\" data-variant=\"B\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Winter-Reiterhof Suchbild B\">\n  <defs>\n    <linearGradient id=\"wsky-B\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#D7C8FA\"/>\n      <stop offset=\"55%\" stop-color=\"#F6DDF0\"/>\n      <stop offset=\"100%\" stop-color=\"#EEF9FF\"/>\n    </linearGradient>\n    <linearGradient id=\"wsnow-B\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\">\n      <stop offset=\"0%\" stop-color=\"#FFFFFF\"/>\n      <stop offset=\"100%\" stop-color=\"#E7F6FF\"/>\n    </linearGradient>\n  </defs>\n\n  <!-- Pastel Winter Sky -->\n  <rect width=\"420\" height=\"260\" fill=\"url(#wsky-B)\"/>\n\n  <!-- Twinkling Stars -->\n  <g fill=\"#FFF7D1\">\n    <circle cx=\"132\" cy=\"30\" r=\"2.5\"/><circle cx=\"195\" cy=\"22\" r=\"3\"/>\n    <circle cx=\"268\" cy=\"34\" r=\"2.2\"/><circle cx=\"386\" cy=\"28\" r=\"2.8\"/>\n    <circle cx=\"225\" cy=\"52\" r=\"2\"/>\n  </g>\n\n  <!-- DIFF 1: Crescent Moon + Companion Star top-left at (58, 40) -->\n  <g transform=\"translate(58,40)\">\n    <path d=\"M 6 -16 A 16 16 0 1 0 6 16 A 12 12 0 1 1 6 -16 Z\" fill=\"#FFE699\" stroke=\"#F5C84C\" stroke-width=\"1.5\"/>\n    \n  </g>\n\n  <!-- Snowy Hills -->\n  <path d=\"M0 172 Q125 138 250 164 T420 152 L420 260 L0 260 Z\" fill=\"#EAF7FF\"/>\n  <path d=\"M0 188 Q160 164 300 184 T420 176 L420 260 L0 260 Z\" fill=\"url(#wsnow-B)\"/>\n\n  <!-- Snowy Pine Trees Left -->\n  <g>\n    <rect x=\"31\" y=\"156\" width=\"10\" height=\"26\" rx=\"3\" fill=\"#B58463\"/>\n    <polygon points=\"36,92 10,132 62,132\" fill=\"#7BD6B8\"/>\n    <polygon points=\"36,112 6,160 66,160\" fill=\"#68C8A8\"/>\n    <!-- Snow cap -->\n    <polygon points=\"36,92 25,110 47,110\" fill=\"#FFFFFF\"/>\n    <!-- DIFF 2: Pink Tree-Top Star (A) vs missing (B) at (36, 86) -->\n    \n  </g>\n\n  <!-- Cozy Snowy Stable (Right) -->\n  <g>\n    <rect x=\"288\" y=\"102\" width=\"112\" height=\"78\" rx=\"6\" fill=\"#FFE0EE\" stroke=\"#E09CB9\" stroke-width=\"2.5\"/>\n    <polygon points=\"278,106 344,58 410,106\" fill=\"#B89CF5\" stroke=\"#8C6AD6\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/>\n    <!-- Snow on roof -->\n    <path d=\"M 278 106 L 344 58 L 410 106 L 401 110 L 344 69 L 287 110 Z\" fill=\"#FFFFFF\"/>\n    <!-- Barn Door -->\n    <rect x=\"322\" y=\"132\" width=\"44\" height=\"48\" rx=\"4\" fill=\"#FFF7EE\" stroke=\"#CFA9D9\" stroke-width=\"2.5\"/>\n    <line x1=\"322\" y1=\"132\" x2=\"366\" y2=\"180\" stroke=\"#E0C3EA\" stroke-width=\"2\"/>\n    <line x1=\"366\" y1=\"132\" x2=\"322\" y2=\"180\" stroke=\"#E0C3EA\" stroke-width=\"2\"/>\n    <!-- Fairy lights along eaves -->\n    <path d=\"M 290 108 Q 344 120 398 108\" fill=\"none\" stroke=\"#8C6AD6\" stroke-width=\"1.8\"/>\n    <circle cx=\"304\" cy=\"112\" r=\"4.5\" fill=\"#FF8AB8\"/>\n    <circle cx=\"324\" cy=\"115\" r=\"4.5\" fill=\"#7ADCC3\"/>\n    <!-- DIFF 3: Middle fairy light Yellow (A) vs Purple/Off (B) at (344, 116) -->\n    <circle cx=\"344\" cy=\"116\" r=\"5\" fill=\"#7B56C9\"/>\n    <circle cx=\"364\" cy=\"115\" r=\"4.5\" fill=\"#FF8AB8\"/>\n    <circle cx=\"384\" cy=\"112\" r=\"4.5\" fill=\"#7ADCC3\"/>\n  </g>\n\n  <!-- Fence + Birdhouse -->\n  <g fill=\"#FFFFFF\" stroke=\"#D2C4EB\" stroke-width=\"2\">\n    <rect x=\"68\" y=\"164\" width=\"218\" height=\"7\" rx=\"3\"/>\n    <rect x=\"78\" y=\"152\" width=\"10\" height=\"40\" rx=\"3\"/>\n    <rect x=\"162\" y=\"148\" width=\"10\" height=\"44\" rx=\"3\"/>\n    <rect x=\"256\" y=\"152\" width=\"10\" height=\"40\" rx=\"3\"/>\n  </g>\n\n  <!-- Birdhouse on middle fence post -->\n  <g transform=\"translate(152,118)\">\n    <rect x=\"4\" y=\"12\" width=\"22\" height=\"20\" rx=\"3\" fill=\"#FAD2A8\" stroke=\"#C69464\" stroke-width=\"2\"/>\n    <polygon points=\"0,14 15,2 30,14\" fill=\"#FF8AB8\" stroke=\"#D1588D\" stroke-width=\"1.8\"/>\n    <circle cx=\"15\" cy=\"22\" r=\"4\" fill=\"#5D4270\"/>\n    <!-- DIFF 4: Little blue winter bird perched on birdhouse roof (A) vs gone (B) at (168, 115) -->\n    \n  </g>\n\n  <!-- Cute Snowman Left-Center -->\n  <g transform=\"translate(106,162)\">\n    <circle cx=\"0\" cy=\"48\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#CFE5F5\" stroke-width=\"2\"/>\n    <circle cx=\"0\" cy=\"18\" r=\"16\" fill=\"#FFFFFF\" stroke=\"#CFE5F5\" stroke-width=\"2\"/>\n    <circle cx=\"0\" cy=\"-4\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#CFE5F5\" stroke-width=\"2\"/>\n    <!-- Eyes & Carrot Nose -->\n    <circle cx=\"-4\" cy=\"-7\" r=\"1.8\" fill=\"#332944\"/>\n    <circle cx=\"4\" cy=\"-7\" r=\"1.8\" fill=\"#332944\"/>\n    <polygon points=\"0,-4 11,-2 0,0\" fill=\"#FF944D\"/>\n    <!-- Pastel Beanie -->\n    <path d=\"M -11 -11 Q 0 -24 11 -11 Z\" fill=\"#B89CF5\" stroke=\"#8C6AD6\" stroke-width=\"1.5\"/>\n    <circle cx=\"0\" cy=\"-21\" r=\"4\" fill=\"#FF8AB8\"/>\n    <!-- Scarf -->\n    <rect x=\"-11\" y=\"5\" width=\"22\" height=\"6\" rx=\"3\" fill=\"#FF8AB8\"/>\n    <rect x=\"4\" y=\"9\" width=\"6\" height=\"14\" rx=\"3\" fill=\"#FF8AB8\"/>\n    <!-- Buttons -->\n    <circle cx=\"0\" cy=\"19\" r=\"2.5\" fill=\"#462B7A\"/>\n    <!-- DIFF 5: Third bottom button on snowman (present in A, missing in B) at (106, 200) -->\n    <circle cx=\"0\" cy=\"29\" r=\"2.5\" fill=\"#462B7A\"/>\n    \n  </g>\n\n  <!-- Pony with Cozy Winter Blanket (Center-Right) -->\n  <g transform=\"translate(174,132)\">\n    <!-- Legs -->\n    <rect x=\"28\" y=\"60\" width=\"10\" height=\"34\" rx=\"4\" fill=\"#C68E68\"/>\n    <rect x=\"44\" y=\"62\" width=\"10\" height=\"32\" rx=\"4\" fill=\"#B57D58\"/>\n    <rect x=\"80\" y=\"60\" width=\"10\" height=\"34\" rx=\"4\" fill=\"#C68E68\"/>\n    <rect x=\"96\" y=\"62\" width=\"10\" height=\"32\" rx=\"4\" fill=\"#B57D58\"/>\n    <!-- Tail -->\n    <path d=\"M 106 46 Q 126 54 118 82 Q 108 76 105 62 Z\" fill=\"#FFF3D6\" stroke=\"#DEC596\" stroke-width=\"1.8\"/>\n    <!-- Body -->\n    <ellipse cx=\"68\" cy=\"50\" rx=\"42\" ry=\"23\" fill=\"#D6A17C\"/>\n    <!-- Winter Blanket -->\n    <path d=\"M 42 28 Q 70 24 98 30 L 96 62 Q 70 67 42 60 Z\" fill=\"#84C5F4\" stroke=\"#4D96CC\" stroke-width=\"2\"/>\n    <!-- DIFF 6: Winter blanket pattern: Yellow Star (A) vs Mint Stripes (B) at (244, 178) -->\n    <line x1='52' y1='42' x2='88' y2='42' stroke='#B9F0DF' stroke-width='4' stroke-linecap='round'/><line x1='52' y1='52' x2='88' y2='52' stroke='#B9F0DF' stroke-width='4' stroke-linecap='round'/>\n    <!-- Neck & Head -->\n    <path d=\"M 33 44 L 22 14 L 42 18 L 48 42 Z\" fill=\"#D6A17C\"/>\n    <ellipse cx=\"22\" cy=\"18\" rx=\"16\" ry=\"11\" fill=\"#D6A17C\" transform=\"rotate(-18 22 18)\"/>\n    <ellipse cx=\"9\" cy=\"23\" rx=\"8\" ry=\"6\" fill=\"#F2D2BA\"/>\n    <polygon points=\"24,7 28,-4 34,6\" fill=\"#D6A17C\"/>\n    <path d=\"M 33 9 Q 45 16 45 32 Q 38 26 35 20 Z\" fill=\"#FFF3D6\"/>\n    <circle cx=\"20\" cy=\"15\" r=\"2.7\" fill=\"#332944\"/>\n  </g>\n\n  <!-- Wooden Sled Bottom-Right -->\n  <g transform=\"translate(322,208)\">\n    <!-- Runners -->\n    <path d=\"M 4 28 L 58 28 Q 70 28 70 16\" fill=\"none\" stroke=\"#B2815B\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n    <line x1=\"16\" y1=\"18\" x2=\"16\" y2=\"28\" stroke=\"#B2815B\" stroke-width=\"3\"/>\n    <line x1=\"48\" y1=\"18\" x2=\"48\" y2=\"28\" stroke=\"#B2815B\" stroke-width=\"3\"/>\n    <rect x=\"6\" y=\"13\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#E3B389\" stroke=\"#B2815B\" stroke-width=\"1.8\"/>\n    <!-- DIFF 7: Wrapped pastel gift box on the sled (present in A, missing in B) at (354, 212) -->\n    \n  </g>\n\n  <!-- Dynamic markers overlay -->\n  <g class=\"diff-overlay\"></g>\n</svg>",
+    "differences": [
+      {
+        "id": "moonstar",
+        "label": "Der kleine Stern neben der Mondsichel",
+        "x": 66,
+        "y": 38,
+        "r": 21
+      },
+      {
+        "id": "treestar",
+        "label": "Der rosa Stern auf der linken Tanne",
+        "x": 36,
+        "y": 86,
+        "r": 20
+      },
+      {
+        "id": "light",
+        "label": "Das mittlere Lämpchen der Lichterkette (Gelb vs. Lila)",
+        "x": 344,
+        "y": 116,
+        "r": 20
+      },
+      {
+        "id": "bird",
+        "label": "Der kleine blaue Vogel auf dem Vogelhäuschen",
+        "x": 169,
+        "y": 115,
+        "r": 21
+      },
+      {
+        "id": "button",
+        "label": "Der dritte Knopf am Bauch des Schneemanns",
+        "x": 106,
+        "y": 202,
+        "r": 20
+      },
+      {
+        "id": "blanket",
+        "label": "Das Muster auf der Pony-Winterdecke (Stern vs. Streifen)",
+        "x": 244,
+        "y": 178,
+        "r": 24
+      },
+      {
+        "id": "gift",
+        "label": "Das rosa Geschenk-Päckchen auf dem Schlitten",
+        "x": 354,
+        "y": 212,
+        "r": 22
+      }
+    ]
+  }
+}

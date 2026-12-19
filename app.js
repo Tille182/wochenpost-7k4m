@@ -37,15 +37,21 @@
         readArticles: [],
         foundWords: [],
         foundDiffs: [],
-        stars: { wordsearch: false, spotdiff: false },
+        quizAnswers: {},
+        gameBest: 0,
+        stars: { wordsearch: false, spotdiff: false, quiz: false, game: false },
         votes: {},
         wish: ""
       };
       saveProgress(data);
     }
-    if (!data.issues[issueId].votes) data.issues[issueId].votes = {};
-    if (typeof data.issues[issueId].wish !== "string") data.issues[issueId].wish = "";
-    return data.issues[issueId];
+    const st = data.issues[issueId];
+    if (!st.votes) st.votes = {};
+    if (!st.quizAnswers) st.quizAnswers = {};
+    if (typeof st.gameBest !== "number") st.gameBest = 0;
+    if (!st.stars) st.stars = { wordsearch: false, spotdiff: false, quiz: false, game: false };
+    if (typeof st.wish !== "string") st.wish = "";
+    return st;
   }
 
   function updateIssueState(issueId, mutator) {
@@ -55,24 +61,33 @@
         readArticles: [],
         foundWords: [],
         foundDiffs: [],
-        stars: { wordsearch: false, spotdiff: false },
+        quizAnswers: {},
+        gameBest: 0,
+        stars: { wordsearch: false, spotdiff: false, quiz: false, game: false },
         votes: {},
         wish: ""
       };
     }
-    if (!data.issues[issueId].votes) data.issues[issueId].votes = {};
-    if (typeof data.issues[issueId].wish !== "string") data.issues[issueId].wish = "";
-    mutator(data.issues[issueId]);
+    const st = data.issues[issueId];
+    if (!st.votes) st.votes = {};
+    if (!st.quizAnswers) st.quizAnswers = {};
+    if (typeof st.gameBest !== "number") st.gameBest = 0;
+    if (!st.stars) st.stars = { wordsearch: false, spotdiff: false, quiz: false, game: false };
+    if (typeof st.wish !== "string") st.wish = "";
+    mutator(st);
     saveProgress(data);
-    return data.issues[issueId];
+    return st;
   }
 
   function countTotalStars() {
     const data = loadProgress();
     let total = 0;
     Object.values(data.issues || {}).forEach((st) => {
-      if (st.stars && st.stars.wordsearch) total += 1;
-      if (st.stars && st.stars.spotdiff) total += 1;
+      if (!st.stars) return;
+      if (st.stars.wordsearch) total += 1;
+      if (st.stars.spotdiff) total += 1;
+      if (st.stars.quiz) total += 1;
+      if (st.stars.game) total += 1;
     });
     return total;
   }
@@ -148,13 +163,22 @@
     const state = getIssueState(currentIssue.id);
     const totalArticles = currentIssue.articles.length;
     const readCount = state.readArticles.length;
-    const puzzlesDone = (state.stars.wordsearch ? 1 : 0) + (state.stars.spotdiff ? 1 : 0);
+    let totalActivities = 2;
+    let doneActivities = (state.stars.wordsearch ? 1 : 0) + (state.stars.spotdiff ? 1 : 0);
+    if (currentIssue.quiz) {
+      totalActivities += 1;
+      if (state.stars.quiz) doneActivities += 1;
+    }
+    if (currentIssue.miniGame) {
+      totalActivities += 1;
+      if (state.stars.game) doneActivities += 1;
+    }
 
     document.getElementById("total-stars").textContent = String(countTotalStars());
     document.getElementById("read-count").textContent = `${readCount}/${totalArticles}`;
-    document.getElementById("puzzle-count").textContent = `${puzzlesDone}/2`;
+    document.getElementById("puzzle-count").textContent = `${doneActivities}/${totalActivities}`;
 
-    const pct = Math.round(((readCount + puzzlesDone) / (totalArticles + 2)) * 100);
+    const pct = Math.round(((readCount + doneActivities) / (totalArticles + totalActivities)) * 100);
     document.getElementById("progress-fill").style.width = `${pct}%`;
   }
 
@@ -722,6 +746,590 @@
     }
   }
 
+  // Profi-Quiz Section
+  function renderQuizSection(quiz, state) {
+    if (!quiz || !quiz.questions || !quiz.questions.length) return "";
+    const answers = state.quizAnswers || {};
+    const total = quiz.questions.length;
+    const answeredCount = Object.keys(answers).length;
+    const correctCount = quiz.questions.filter((q) => answers[q.id] === q.correctIndex).length;
+    const solved = !!(state.stars && state.stars.quiz);
+
+    const itemsHtml = quiz.questions
+      .map((q, qIdx) => {
+        const chosen = answers[q.id];
+        const hasChosen = typeof chosen === "number";
+        const optsHtml = q.options
+          .map((opt, oIdx) => {
+            let cls = "quiz-opt";
+            if (hasChosen) {
+              if (oIdx === q.correctIndex) cls += " is-correct";
+              else if (oIdx === chosen) cls += " is-wrong";
+            }
+            return `<button type="button" class="${cls}" data-quiz-q="${escapeHtml(q.id)}" data-quiz-opt="${oIdx}" ${hasChosen ? "disabled" : ""}>${escapeHtml(opt)}</button>`;
+          })
+          .join("");
+        const explainHtml = hasChosen
+          ? `<div class="quiz-explain">${chosen === q.correctIndex ? "✅ Richtig! " : "💡 Fast: "}${escapeHtml(q.explanation)}</div>`
+          : "";
+        return `
+          <div class="quiz-item">
+            <p class="quiz-q">${qIdx + 1}. ${escapeHtml(q.question)}</p>
+            <div class="quiz-options">${optsHtml}</div>
+            ${explainHtml}
+          </div>
+        `;
+      })
+      .join("");
+
+    const minCorrect = quiz.minCorrectForStar || Math.max(1, total - 1);
+    return `
+      <section class="puzzle-card theme-lilac" id="rubrik-quiz">
+        <div class="card-kicker kicker-lilac">🧠 Samstags-Extra · Profi-Quiz</div>
+        <div class="puzzle-header">
+          <h2 class="story-title">${escapeHtml(quiz.title)}</h2>
+          <span class="puzzle-status-badge ${solved ? "solved" : ""}" id="quiz-status">${correctCount}/${total} richtig</span>
+        </div>
+        <p class="puzzle-help">${escapeHtml(quiz.instructions)}</p>
+        <div class="quiz-list">${itemsHtml}</div>
+        ${answeredCount === total && !solved ? `<div class="puzzle-actions"><button type="button" class="hint-btn" id="quiz-retry-btn">🔄 Quiz nochmal versuchen</button><span class="source-tag">Ab ${minCorrect} von ${total} Richtigen gibt’s 1 Sammel-Stern!</span></div>` : ""}
+        <div class="star-banner" id="quiz-star-banner" ${solved ? "" : "hidden"}>
+          ⭐ Quiz-Champ! ${correctCount}/${total} richtig – du hast dir 1 Bonus-Stern gesichert!
+        </div>
+        ${renderFeedbackRow("puzzle-quiz", state)}
+      </section>
+    `;
+  }
+
+  function setupQuizEvents() {
+    if (!currentIssue || !currentIssue.quiz) return;
+    const quiz = currentIssue.quiz;
+    const minCorrect = quiz.minCorrectForStar || Math.max(1, quiz.questions.length - 1);
+
+    document.querySelectorAll("[data-quiz-q]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const qId = btn.dataset.quizQ;
+        const optIdx = Number(btn.dataset.quizOpt);
+        const qObj = quiz.questions.find((q) => q.id === qId);
+        if (!qObj) return;
+
+        let justEarnedStar = false;
+        updateIssueState(currentIssue.id, (st) => {
+          if (typeof st.quizAnswers[qId] === "number") return;
+          st.quizAnswers[qId] = optIdx;
+          const correctNow = quiz.questions.filter((q) => st.quizAnswers[q.id] === q.correctIndex).length;
+          if (correctNow >= minCorrect && !st.stars.quiz) {
+            st.stars.quiz = true;
+            justEarnedStar = true;
+          }
+        });
+
+        renderIssue(currentIssue);
+        const quizEl = document.getElementById("rubrik-quiz");
+        if (quizEl) quizEl.scrollIntoView({ behavior: "instant", block: "nearest" });
+
+        if (justEarnedStar) {
+          launchConfetti();
+          showToast("🎉 Profi-Quiz gemeistert! +1 Bonus-Stern!");
+        } else if (optIdx === qObj.correctIndex) {
+          showToast("✅ Volltreffer!");
+        }
+      });
+    });
+
+    const retryBtn = document.getElementById("quiz-retry-btn");
+    if (retryBtn) {
+      retryBtn.addEventListener("click", () => {
+        updateIssueState(currentIssue.id, (st) => {
+          st.quizAnswers = {};
+        });
+        renderIssue(currentIssue);
+        const quizEl = document.getElementById("rubrik-quiz");
+        if (quizEl) quizEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
+  }
+
+  // Galopp-Parcours Fullscreen Mini-Game
+  let gameRaf = null;
+  let gameKeyHandler = null;
+
+  function renderMiniGameSection(miniGame, state) {
+    if (!miniGame) return "";
+    const solved = !!(state.stars && state.stars.game);
+    const best = state.gameBest || 0;
+    const target = miniGame.targetScore || 120;
+    return `
+      <section class="game-launch-card" id="rubrik-spiel">
+        <div class="card-kicker kicker-rose">🎮 Samstags-Spiel · Eigenes Fenster</div>
+        <div class="puzzle-header">
+          <h2 class="story-title">${escapeHtml(miniGame.title)}</h2>
+          <span class="puzzle-status-badge ${solved ? "solved" : ""}" id="game-card-status">${solved ? "⭐ Stern geholt!" : `Ziel: ${target} Pkt`}</span>
+        </div>
+        <p class="puzzle-help">${escapeHtml(miniGame.description)}</p>
+        <div class="game-meta-row">
+          <span class="stat-pill">🏆 Dein Rekord: <strong id="game-card-best">${best}</strong> Pkt</span>
+          <span class="stat-pill">⭐ Bonus-Stern ab <strong>${target}</strong> Pkt</span>
+        </div>
+        <button type="button" id="open-galopp-btn" class="game-open-btn">🐴 Spiel-Fenster starten!</button>
+        <div class="star-banner" id="game-star-banner" ${solved ? "" : "hidden"}>
+          ⭐ Spitzen-Galopp! Du hast über ${target} Punkte geschafft und 1 Bonus-Stern geholt!
+        </div>
+        ${renderFeedbackRow("puzzle-game", state)}
+      </section>
+    `;
+  }
+
+  function openGaloppGame(miniGame) {
+    const modal = document.getElementById("game-modal");
+    const canvas = document.getElementById("galopp-canvas");
+    const overlay = document.getElementById("game-overlay");
+    const overlayTitle = document.getElementById("game-overlay-title");
+    const overlayText = document.getElementById("game-overlay-text");
+    const startBtn = document.getElementById("game-start-btn");
+    const closeBtn = document.getElementById("game-close-btn");
+    const jumpBtn = document.getElementById("game-jump-btn");
+    const scoreEl = document.getElementById("game-score");
+    const bestEl = document.getElementById("game-best");
+    if (!modal || !canvas) return;
+
+    const targetScore = (miniGame && miniGame.targetScore) || 120;
+    const ctx = canvas.getContext("2d");
+    const W = 720;
+    const H = 420;
+    const GROUND_Y = 340;
+
+    let running = false;
+    let score = 0;
+    let best = getIssueState(currentIssue.id).gameBest || 0;
+    let speed = 300;
+    let lastTs = 0;
+    let spawnTimer = 0.8;
+    let itemTimer = 1.2;
+    let gallopPhase = 0;
+    let starAwardedThisRun = false;
+
+    const pony = { x: 112, y: GROUND_Y, vy: 0, jumpsLeft: 2, spin: 0 };
+    let obstacles = [];
+    let collectibles = [];
+    let particles = [];
+    const flakes = Array.from({ length: 28 }, () => ({
+      x: Math.random() * W,
+      y: Math.random() * (GROUND_Y - 20),
+      r: 2 + Math.random() * 3,
+      vx: -25 - Math.random() * 30,
+      vy: 15 + Math.random() * 25
+    }));
+
+    bestEl.textContent = String(best);
+    scoreEl.textContent = "0";
+    overlayTitle.textContent = "Bereit für den Galopp? 🐴✨";
+    overlayText.innerHTML = `Tippe auf das Spielfeld zum Springen – tippe in der Luft nochmal für einen <strong>Doppelsprung</strong>! Sammle goldene Hufeisen (+15) &amp; Sterne (+25). Ab <strong>${targetScore} Punkten</strong> gibt’s +1 Bonus-Stern!`;
+    startBtn.textContent = "▶ Los galoppieren!";
+    overlay.hidden = false;
+    modal.hidden = false;
+
+    function spawnBurst(x, y, color, count) {
+      for (let i = 0; i < count; i += 1) {
+        particles.push({
+          x,
+          y,
+          vx: (Math.random() - 0.5) * 220,
+          vy: -60 - Math.random() * 170,
+          r: 3 + Math.random() * 4,
+          color,
+          life: 0.55 + Math.random() * 0.25
+        });
+      }
+    }
+
+    function doJump() {
+      if (!running) return;
+      if (pony.jumpsLeft > 0) {
+        const isDouble = pony.jumpsLeft === 1;
+        pony.vy = isDouble ? -560 : -620;
+        pony.jumpsLeft -= 1;
+        if (isDouble) {
+          pony.spin = Math.PI * 2;
+          spawnBurst(pony.x, pony.y - 24, "#FF8AB8", 10);
+        } else {
+          spawnBurst(pony.x - 10, GROUND_Y, "#FFFFFF", 6);
+        }
+      }
+    }
+
+    function startRun() {
+      running = true;
+      score = 0;
+      speed = 310;
+      spawnTimer = 1.0;
+      itemTimer = 1.3;
+      starAwardedThisRun = false;
+      pony.y = GROUND_Y;
+      pony.vy = 0;
+      pony.jumpsLeft = 2;
+      pony.spin = 0;
+      obstacles = [];
+      collectibles = [];
+      particles = [];
+      scoreEl.textContent = "0";
+      overlay.hidden = true;
+      lastTs = performance.now();
+      cancelAnimationFrame(gameRaf);
+      gameRaf = requestAnimationFrame(loop);
+    }
+
+    function endRun() {
+      running = false;
+      const finalScore = Math.floor(score);
+      let newRecord = false;
+      let earnedStar = false;
+      updateIssueState(currentIssue.id, (st) => {
+        if (finalScore > (st.gameBest || 0)) {
+          st.gameBest = finalScore;
+          best = finalScore;
+          newRecord = true;
+        }
+        if (finalScore >= targetScore && !st.stars.game) {
+          st.stars.game = true;
+          earnedStar = true;
+        }
+      });
+      bestEl.textContent = String(best);
+      const cardBest = document.getElementById("game-card-best");
+      if (cardBest) cardBest.textContent = String(best);
+      if (earnedStar) {
+        const statusEl = document.getElementById("game-card-status");
+        if (statusEl) {
+          statusEl.textContent = "⭐ Stern geholt!";
+          statusEl.classList.add("solved");
+        }
+        const banner = document.getElementById("game-star-banner");
+        if (banner) banner.hidden = false;
+        launchConfetti();
+      }
+      updateHeaderStats();
+
+      overlayTitle.textContent = earnedStar
+        ? "🌟 Bonus-Stern geholt!"
+        : newRecord
+          ? `🏆 Neuer Rekord: ${finalScore} Punkte!`
+          : `Hoppala! ${finalScore} Punkte`;
+      overlayText.innerHTML = finalScore >= targetScore
+        ? `Stark geritten! Dein Rekord liegt jetzt bei <strong>${best} Punkten</strong>.`
+        : `Du hast <strong>${finalScore} Punkte</strong> geschafft – noch ${Math.max(0, targetScore - finalScore)} Punkte bis zum Bonus-Stern!`;
+      startBtn.textContent = "🔄 Nochmal galoppieren!";
+      overlay.hidden = false;
+    }
+
+    function drawPony(px, py, phase, spinAngle) {
+      ctx.save();
+      ctx.translate(px, py - 26);
+      if (spinAngle > 0.05) {
+        ctx.rotate(-spinAngle);
+      }
+      const legSwing = py >= GROUND_Y - 1 ? Math.sin(phase * 14) * 9 : 6;
+      // Legs
+      ctx.fillStyle = "#C68E68";
+      ctx.fillRect(-20 + legSwing * 0.4, 8, 7, 20);
+      ctx.fillRect(-8 - legSwing * 0.4, 8, 7, 20);
+      ctx.fillRect(10 - legSwing * 0.4, 8, 7, 20);
+      ctx.fillRect(20 + legSwing * 0.4, 8, 7, 20);
+      // Flowing tail
+      ctx.fillStyle = "#FFF3D6";
+      ctx.beginPath();
+      ctx.ellipse(-30, 0, 12, 6, -0.3 + Math.sin(phase * 10) * 0.2, 0, Math.PI * 2);
+      ctx.fill();
+      // Body
+      ctx.fillStyle = "#D6A17C";
+      ctx.beginPath();
+      ctx.ellipse(2, 0, 27, 15, 0, 0, Math.PI * 2);
+      ctx.fill();
+      // Pastel lilac saddlecloth + gold star
+      ctx.fillStyle = "#B89CF5";
+      ctx.beginPath();
+      ctx.roundRect(-10, -14, 22, 16, 5);
+      ctx.fill();
+      ctx.fillStyle = "#FFE28A";
+      ctx.beginPath();
+      ctx.arc(1, -6, 4, 0, Math.PI * 2);
+      ctx.fill();
+      // Neck & Head
+      ctx.fillStyle = "#D6A17C";
+      ctx.beginPath();
+      ctx.moveTo(16, -6);
+      ctx.lineTo(28, -28);
+      ctx.lineTo(38, -22);
+      ctx.lineTo(26, 4);
+      ctx.closePath();
+      ctx.fill();
+      ctx.beginPath();
+      ctx.ellipse(35, -24, 12, 8, 0.2, 0, Math.PI * 2);
+      ctx.fill();
+      // Ear & Mane
+      ctx.fillStyle = "#FFF3D6";
+      ctx.beginPath();
+      ctx.ellipse(22, -19, 5, 9, -0.4, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = "#D6A17C";
+      ctx.beginPath();
+      ctx.moveTo(27, -30);
+      ctx.lineTo(30, -39);
+      ctx.lineTo(35, -30);
+      ctx.closePath();
+      ctx.fill();
+      // Eye
+      ctx.fillStyle = "#332944";
+      ctx.beginPath();
+      ctx.arc(36, -26, 2.3, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawScene() {
+      // Sky gradient
+      const sky = ctx.createLinearGradient(0, 0, 0, GROUND_Y);
+      sky.addColorStop(0, "#E4D5FF");
+      sky.addColorStop(0.6, "#FFE6F2");
+      sky.addColorStop(1, "#F4FFF9");
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, W, H);
+
+      // Soft pastel winter hills
+      ctx.fillStyle = "#D8F6EC";
+      ctx.beginPath();
+      ctx.moveTo(0, GROUND_Y);
+      ctx.quadraticCurveTo(180, 235, 360, 290);
+      ctx.quadraticCurveTo(540, 225, W, 285);
+      ctx.lineTo(W, GROUND_Y);
+      ctx.closePath();
+      ctx.fill();
+
+      // Snowflakes
+      ctx.fillStyle = "rgba(255,255,255,0.85)";
+      flakes.forEach((f) => {
+        ctx.beginPath();
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      // Snowy pastel meadow ground
+      ctx.fillStyle = "#FFFFFF";
+      ctx.fillRect(0, GROUND_Y, W, H - GROUND_Y);
+      ctx.fillStyle = "#B9F0DF";
+      ctx.fillRect(0, GROUND_Y, W, 8);
+
+      // Obstacles (Striped horse jumps & pastel vault boxes)
+      obstacles.forEach((ob) => {
+        if (ob.kind === "vault") {
+          ctx.fillStyle = "#F5D0A9";
+          ctx.strokeStyle = "#C69464";
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          ctx.roundRect(ob.x, GROUND_Y - ob.h, ob.w, ob.h, 6);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = "#FF8AB8";
+          ctx.fillRect(ob.x + 2, GROUND_Y - ob.h + 2, ob.w - 4, 12);
+        } else {
+          ctx.fillStyle = "#FFFFFF";
+          ctx.fillRect(ob.x + 4, GROUND_Y - ob.h, 8, ob.h);
+          ctx.fillRect(ob.x + ob.w - 12, GROUND_Y - ob.h, 8, ob.h);
+          ctx.fillStyle = "#B89CF5";
+          ctx.fillRect(ob.x, GROUND_Y - ob.h + 8, ob.w, 10);
+          ctx.fillStyle = "#6CD5B7";
+          ctx.fillRect(ob.x, GROUND_Y - ob.h + 26, ob.w, 10);
+        }
+      });
+
+      // Collectibles (Horseshoes & Stars)
+      collectibles.forEach((it) => {
+        ctx.save();
+        ctx.translate(it.x, it.y);
+        if (it.kind === "star") {
+          ctx.fillStyle = "#FF8AB8";
+          ctx.strokeStyle = "#FFFFFF";
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          for (let i = 0; i < 10; i += 1) {
+            const rad = i % 2 === 0 ? 15 : 7;
+            const ang = (Math.PI / 5) * i - Math.PI / 2;
+            const sx = Math.cos(ang) * rad;
+            const sy = Math.sin(ang) * rad;
+            if (i === 0) ctx.moveTo(sx, sy);
+            else ctx.lineTo(sx, sy);
+          }
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+        } else {
+          ctx.strokeStyle = "#FFB703";
+          ctx.lineWidth = 5;
+          ctx.lineCap = "round";
+          ctx.beginPath();
+          ctx.arc(0, 0, 11, 0.2 * Math.PI, 0.8 * Math.PI, true);
+          ctx.stroke();
+        }
+        ctx.restore();
+      });
+
+      // Particles
+      particles.forEach((p) => {
+        ctx.fillStyle = p.color;
+        ctx.globalAlpha = Math.max(0, p.life * 1.4);
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.globalAlpha = 1;
+      });
+
+      drawPony(pony.x, pony.y, gallopPhase, pony.spin);
+    }
+
+    function loop(ts) {
+      if (!running) return;
+      const dt = Math.min(0.04, (ts - lastTs) / 1000);
+      lastTs = ts;
+      gallopPhase += dt;
+      speed = Math.min(540, speed + dt * 9);
+      score += dt * 12;
+
+      // Live star milestone during run!
+      if (!starAwardedThisRun && Math.floor(score) >= targetScore) {
+        starAwardedThisRun = true;
+        spawnBurst(pony.x + 20, pony.y - 50, "#FFD166", 18);
+      }
+
+      // Physics
+      pony.vy += 1750 * dt;
+      pony.y += pony.vy * dt;
+      if (pony.y >= GROUND_Y) {
+        pony.y = GROUND_Y;
+        pony.vy = 0;
+        pony.jumpsLeft = 2;
+        pony.spin = 0;
+      } else if (pony.spin > 0) {
+        pony.spin = Math.max(0, pony.spin - dt * 14);
+      }
+
+      // Snowflakes
+      flakes.forEach((f) => {
+        f.x += f.vx * dt;
+        f.y += f.vy * dt;
+        if (f.x < -10) f.x = W + 10;
+        if (f.y > GROUND_Y - 10) f.y = -8;
+      });
+
+      // Spawn obstacles
+      spawnTimer -= dt;
+      if (spawnTimer <= 0) {
+        const isTall = Math.random() > 0.55;
+        obstacles.push({
+          x: W + 30,
+          w: isTall ? 44 : 52,
+          h: isTall ? 64 : 46,
+          kind: Math.random() > 0.45 ? "fence" : "vault"
+        });
+        spawnTimer = Math.max(0.85, 1.55 - (speed - 310) / 480) + Math.random() * 0.45;
+      }
+
+      // Spawn collectibles
+      itemTimer -= dt;
+      if (itemTimer <= 0) {
+        collectibles.push({
+          x: W + 40,
+          y: GROUND_Y - 70 - Math.random() * 110,
+          kind: Math.random() > 0.65 ? "star" : "shoe"
+        });
+        itemTimer = 1.1 + Math.random() * 0.9;
+      }
+
+      // Move & collide obstacles (fair forgiving hitbox!)
+      const pLeft = pony.x - 18;
+      const pRight = pony.x + 22;
+      const pTop = pony.y - 44;
+      const pBottom = pony.y - 4;
+
+      for (let i = obstacles.length - 1; i >= 0; i -= 1) {
+        const ob = obstacles[i];
+        ob.x -= speed * dt;
+        if (ob.x + ob.w < -20) {
+          obstacles.splice(i, 1);
+          continue;
+        }
+        if (pRight > ob.x + 6 && pLeft < ob.x + ob.w - 6 && pBottom > GROUND_Y - ob.h + 6 && pTop < GROUND_Y) {
+          drawScene();
+          endRun();
+          return;
+        }
+      }
+
+      // Collectibles
+      for (let i = collectibles.length - 1; i >= 0; i -= 1) {
+        const it = collectibles[i];
+        it.x -= speed * dt;
+        if (it.x < -30) {
+          collectibles.splice(i, 1);
+          continue;
+        }
+        if (Math.hypot(pony.x + 6 - it.x, pony.y - 28 - it.y) < 38) {
+          score += it.kind === "star" ? 25 : 15;
+          spawnBurst(it.x, it.y, it.kind === "star" ? "#FF8AB8" : "#FFD166", 12);
+          collectibles.splice(i, 1);
+        }
+      }
+
+      // Particles
+      for (let i = particles.length - 1; i >= 0; i -= 1) {
+        const p = particles[i];
+        p.x += p.vx * dt;
+        p.y += p.vy * dt;
+        p.vy += 400 * dt;
+        p.life -= dt;
+        if (p.life <= 0) particles.splice(i, 1);
+      }
+
+      scoreEl.textContent = String(Math.floor(score));
+      drawScene();
+      gameRaf = requestAnimationFrame(loop);
+    }
+
+    function closeModal() {
+      running = false;
+      cancelAnimationFrame(gameRaf);
+      modal.hidden = true;
+      if (gameKeyHandler) {
+        window.removeEventListener("keydown", gameKeyHandler);
+        gameKeyHandler = null;
+      }
+    }
+
+    startBtn.onclick = startRun;
+    closeBtn.onclick = closeModal;
+    jumpBtn.onpointerdown = (e) => {
+      e.preventDefault();
+      if (!running && overlay.hidden) return;
+      if (!running) startRun();
+      else doJump();
+    };
+    canvas.onpointerdown = (e) => {
+      e.preventDefault();
+      doJump();
+    };
+    if (gameKeyHandler) window.removeEventListener("keydown", gameKeyHandler);
+    gameKeyHandler = (e) => {
+      if (e.code === "Space" || e.code === "ArrowUp") {
+        e.preventDefault();
+        if (running) doJump();
+        else if (!modal.hidden) startRun();
+      } else if (e.code === "Escape") {
+        closeModal();
+      }
+    };
+    window.addEventListener("keydown", gameKeyHandler);
+    drawScene();
+  }
+
   function buildFeedbackText(issue, state) {
     const labelMap = {};
     issue.articles.forEach((a) => {
@@ -729,6 +1337,8 @@
     });
     labelMap["puzzle-wordsearch"] = "Rätsel 1: Wortsuche";
     labelMap["puzzle-spotdiff"] = "Rätsel 2: Suchbild";
+    labelMap["puzzle-quiz"] = "Samstags-Extra: Profi-Quiz";
+    labelMap["puzzle-game"] = "Samstags-Spiel: Galopp-Parcours";
 
     const more = [];
     const less = [];
@@ -841,11 +1451,18 @@
 
     const container = document.getElementById("issue-content");
     const articlesHtml = issue.articles.map((a) => renderArticle(a, state)).join("");
+    const gameHtml = renderMiniGameSection(issue.miniGame, state);
+    const quizHtml = renderQuizSection(issue.quiz, state);
     const wsHtml = renderWordSearchSection(issue.wordSearch, state);
     const diffHtml = renderSpotDiffSection(issue.spotDifference, state);
     const fbHtml = renderFeedbackSection(issue, state);
 
-    container.innerHTML = articlesHtml + wsHtml + diffHtml + fbHtml;
+    const navGame = document.getElementById("nav-game-chip");
+    if (navGame) navGame.hidden = !issue.miniGame;
+    const navQuiz = document.getElementById("nav-quiz-chip");
+    if (navQuiz) navQuiz.hidden = !issue.quiz;
+
+    container.innerHTML = articlesHtml + gameHtml + quizHtml + wsHtml + diffHtml + fbHtml;
 
     // Bind "Gelesen" buttons
     container.querySelectorAll("[data-toggle-read]").forEach((btn) => {
@@ -881,6 +1498,12 @@
       });
     });
 
+    const openGameBtn = document.getElementById("open-galopp-btn");
+    if (openGameBtn && issue.miniGame) {
+      openGameBtn.addEventListener("click", () => openGaloppGame(issue.miniGame));
+    }
+
+    setupQuizEvents();
     setupWordSearchEvents();
     setupSpotDiffEvents();
     setupFeedbackEvents(issue);
@@ -923,8 +1546,8 @@
           st.readArticles = [];
           st.foundWords = [];
           st.foundDiffs = [];
-          // Keep total stars or reset puzzles cleanly so she can replay:
-          st.stars = { wordsearch: false, spotdiff: false };
+          st.quizAnswers = {};
+          st.stars = { wordsearch: false, spotdiff: false, quiz: false, game: false };
         });
         renderIssue(currentIssue);
         showToast("Alles zurückgesetzt – viel Spaß beim Nochmal-Rätseln!");

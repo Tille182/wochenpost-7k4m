@@ -1,6 +1,12 @@
 {
   "issues": [
     {
+      "id": "ausgabe-03",
+      "number": 3,
+      "dateLabel": "Samstag, 19. Dezember 2026 (Sonderausgabe)",
+      "file": "ausgabe-03.json"
+    },
+    {
       "id": "ausgabe-02",
       "number": 2,
       "dateLabel": "18. Dezember 2026",

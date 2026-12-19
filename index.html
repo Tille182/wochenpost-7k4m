@@ -12,7 +12,7 @@
   <link rel="manifest" href="./manifest.json">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
   <link rel="apple-touch-icon" href="./icon.svg">
-  <link rel="stylesheet" href="./styles.css?v=2">
+  <link rel="stylesheet" href="./styles.css?v=3">
 </head>
 <body>
   <canvas id="confetti-canvas" aria-hidden="true"></canvas>
@@ -50,6 +50,8 @@
       <a href="#rubrik-rekord" class="nav-chip chip-rose">🏆 Rekord</a>
       <a href="#rubrik-wortsuche" class="nav-chip chip-lilac">🔤 Wortsuche</a>
       <a href="#rubrik-fehler" class="nav-chip chip-mint">🔍 Suchbild</a>
+      <a href="#rubrik-spiel" class="nav-chip chip-rose" id="nav-game-chip" hidden>🎮 Spiel</a>
+      <a href="#rubrik-quiz" class="nav-chip chip-lilac" id="nav-quiz-chip" hidden>🧠 Quiz</a>
       <a href="#rubrik-feedback" class="nav-chip chip-rose">💌 Feedback</a>
     </nav>
 
@@ -69,8 +71,34 @@
     </footer>
   </div>
 
+  <div id="game-modal" class="game-modal" hidden role="dialog" aria-modal="true" aria-label="Galopp-Parcours Spielfenster">
+    <div class="game-window">
+      <div class="game-topbar">
+        <div class="game-topbar-title">🐴 Galopp-Parcours</div>
+        <div class="game-hud">
+          <span>Punkte: <strong id="game-score">0</strong></span>
+          <span>Rekord: <strong id="game-best">0</strong></span>
+        </div>
+        <button type="button" id="game-close-btn" class="game-close-btn" aria-label="Spielfenster schließen">✕ Zurück</button>
+      </div>
+      <div class="game-stage-wrap">
+        <canvas id="galopp-canvas" width="720" height="420"></canvas>
+        <div id="game-overlay" class="game-overlay">
+          <div class="game-overlay-card">
+            <h3 id="game-overlay-title">Bereit für den Galopp? 🐴✨</h3>
+            <p id="game-overlay-text">Tippe auf das Spielfeld zum Springen – tippe in der Luft noch einmal für einen <strong>Doppelsprung</strong>! Sammle Hufeisen &amp; Turn-Sterne. Ab <strong>120 Punkten</strong> gibt’s +1 Bonus-Stern!</p>
+            <button type="button" id="game-start-btn" class="game-start-btn">▶ Los galoppieren!</button>
+          </div>
+        </div>
+      </div>
+      <div class="game-controls-bar">
+        <button type="button" id="game-jump-btn" class="game-jump-btn">⬆ SPRINGEN (oder einfach aufs Bild tippen)</button>
+      </div>
+    </div>
+  </div>
+
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=2" defer></script>
+  <script src="./app.js?v=3" defer></script>
 </body>
 </html>
